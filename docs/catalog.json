@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "mlp",
+    "name": "MLP",
+    "family": "baseline",
+    "tasks": [
+      "classification",
+      "forecasting"
+    ],
+    "year": 2017,
+    "tagline": "从固定窗口到全连接映射",
+    "principle": "将固定长度的时序窗口展平，通过全连接层与非线性激活学习输入到标签或未来值的映射。它不内置时间平移、局部性或递归记忆等归纳偏置，因此常被用作判断复杂时序结构是否真正有益的简单基线。",
+    "applications": "适用于长度一致、时间对齐的短序列分类与滑动窗口预测；当数据量有限时，应控制隐藏层宽度并配合正则化。",
+    "advantages": "结构直观、易于实现与并行计算，适合作为实验起点；能学习窗口内各位置之间的非线性组合关系。",
+    "limitations": "展平会弱化局部时序结构；输入长度固定，对平移和尺度变化敏感，长窗口下参数量可能迅速增长。",
+    "architecture": [
+      "固定窗口",
+      "Flatten",
+      "Dense + ReLU",
+      "Dense",
+      "分类 / 回归头"
+    ],
+    "formula": "h = σ(W₁ vec(X) + b₁); ŷ = W₂h + b₂",
+    "papers": [
+      {
+        "title": "Time Series Classification from Scratch with Deep Neural Networks: A Strong Baseline",
+        "authors": "Zhiguang Wang, Weizhong Yan, Tim Oates",
+        "year": 2017,
+        "url": "https://arxiv.org/abs/1611.06455",
+        "kind": "权威基线论文",
+        "venue": "IJCNN 2017；预印本 2016",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "逐个局部窗口经过固定权重 tanh 隐层和均值读出；它是滑窗特征实验，不是整段分类器，也没有监督训练。",
+    "parameterGuide": [
+      "窗口长度决定可见历史",
+      "隐藏层宽度控制容量",
+      "Dropout 与权重衰减抑制过拟合"
+    ]
+  },
+  {
+    "id": "cnn",
+    "name": "1D-CNN",
+    "family": "baseline",
+    "tasks": [
+      "classification",
+      "reconstruction",
+      "representation"
+    ],
+    "year": 2016,
+    "tagline": "让局部滤波器沿时间轴滑动",
+    "principle": "一维卷积核沿时间轴共享权重，提取局部波形、边缘和频率相关特征；逐层堆叠扩大感受野。卷积、激活和池化构成特征提取器，再连接任务头。所引论文是心电应用代表作，并非一维卷积的首次提出。",
+    "applications": "适用于 ECG、振动、声音与可穿戴传感器的局部形态识别；配合解码器可用于去噪和信号重建。",
+    "advantages": "局部权重共享降低参数量，适合并行和端侧部署；同一波形出现在不同时间位置时仍可被检测。",
+    "limitations": "有限感受野可能遗漏远距离依赖；池化可能丢失精确位置，采样率或时间尺度变化需要额外处理。",
+    "architecture": [
+      "原始信号",
+      "Conv1D",
+      "激活 / Pooling",
+      "特征向量",
+      "任务头"
+    ],
+    "formula": "yₜ = σ(Σₖ wₖ xₜ₋ₖ + b)",
+    "papers": [
+      {
+        "title": "Real-Time Patient-Specific ECG Classification by 1-D Convolutional Neural Networks",
+        "authors": "Serkan Kiranyaz, Turker Ince, Moncef Gabbouj",
+        "year": 2016,
+        "url": "https://doi.org/10.1109/TBME.2015.2468589",
+        "kind": "权威基线论文",
+        "venue": "IEEE TBME 63(3), 664–675；在线 2015",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "展示手工卷积核的局部滤波响应；它帮助理解卷积算子，不等同于论文中的训练后分类器。",
+    "parameterGuide": [
+      "卷积核大小控制局部范围",
+      "步长影响时间分辨率",
+      "通道数决定特征数量"
+    ]
+  },
+  {
+    "id": "fcn",
+    "name": "FCN",
+    "family": "baseline",
+    "tasks": [
+      "classification",
+      "representation"
+    ],
+    "year": 2017,
+    "tagline": "卷积特征与全局平均池化",
+    "principle": "时序 FCN 使用多层一维卷积提取特征，并用全局平均池化将每个通道压缩成一个值，减少全连接参数。池化特征进入分类层后，可结合分类权重构造 CAM，观察哪些时间片段对类别分数有贡献。",
+    "applications": "适用于单变量或多变量整段时序分类，是 UCR 等基准上的常用起点；可导出池化特征用于检索。",
+    "advantages": "结构简洁且参数经济；全局平均池化允许处理不同长度，类激活映射有助于检查模型关注区域。",
+    "limitations": "全局平均可能弱化先后顺序和精确时间位置；CAM 仅是贡献可视化，不能直接解释因果关系。",
+    "architecture": [
+      "时序输入",
+      "Conv1D × 3",
+      "Global Average Pooling",
+      "Softmax"
+    ],
+    "formula": "z_c = (1/T) Σₜ Hₜ,c; score_k = Σ_c W_k,c z_c",
+    "papers": [
+      {
+        "title": "Time Series Classification from Scratch with Deep Neural Networks: A Strong Baseline",
+        "authors": "Zhiguang Wang, Weizhong Yan, Tim Oates",
+        "year": 2017,
+        "url": "https://arxiv.org/abs/1611.06455",
+        "kind": "权威基线论文",
+        "venue": "IJCNN 2017；预印本 2016",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "计算固定均值卷积、ReLU 与全局平均池化；曲线是中间特征，本实验不计算类别激活图 CAM，也没有分类头。",
+    "parameterGuide": [
+      "核大小控制模式尺度",
+      "通道数控制表征容量",
+      "池化方式影响位置敏感性"
+    ]
+  },
+  {
+    "id": "resnet",
+    "name": "ResNet · 时序",
+    "family": "baseline",
+    "tasks": [
+      "classification",
+      "representation",
+      "reconstruction"
+    ],
+    "year": 2017,
+    "tagline": "用残差连接学习增量",
+    "principle": "残差块通过跳跃连接将输入与卷积变换相加，使网络学习相对于输入的修正量。时序版本把二维卷积换成一维卷积，堆叠残差块后汇聚特征。残差思想来自视觉架构，时序基线提供了对应的分类实例。",
+    "applications": "适用于需要较深特征提取器的波形分类与表征学习；设计匹配的输出头后也可用于去噪重建。",
+    "advantages": "跳跃路径有助于优化深网络并保留输入信息；可组合多层卷积，在局部与高层模式之间建立联系。",
+    "limitations": "仍受卷积感受野约束；残差连接并不保证泛化，较深网络对小样本、噪声和正则化更敏感。",
+    "architecture": [
+      "输入 x",
+      "残差卷积块",
+      "F(x) + x",
+      "全局池化",
+      "任务头"
+    ],
+    "formula": "y = σ(F(x) + P(x))",
+    "papers": [
+      {
+        "title": "Time Series Classification from Scratch with Deep Neural Networks: A Strong Baseline",
+        "authors": "Zhiguang Wang, Weizhong Yan, Tim Oates",
+        "year": 2017,
+        "url": "https://arxiv.org/abs/1611.06455",
+        "kind": "权威基线论文",
+        "venue": "IJCNN 2017；预印本 2016",
+        "verified": "2026-12-08"
+      },
+      {
+        "title": "Deep Residual Learning for Image Recognition",
+        "authors": "Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun",
+        "year": 2016,
+        "url": "https://arxiv.org/abs/1512.03385",
+        "kind": "架构源论文",
+        "venue": "CVPR 2016；预印本 2015",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "观察残差分支和跳跃路径相加后的变化；实验不包含完整 ResNet 的训练与分类能力。",
+    "parameterGuide": [
+      "残差块数量决定深度",
+      "通道变化时需要投影捷径",
+      "残差分支强度便于理解增量学习"
+    ]
+  },
+  {
+    "id": "inceptiontime",
+    "name": "InceptionTime",
+    "family": "baseline",
+    "tasks": [
+      "classification",
+      "representation"
+    ],
+    "year": 2020,
+    "tagline": "并行卷积读取不同时间尺度",
+    "principle": "Inception 模块并行使用不同大小的一维卷积核，并将多尺度特征拼接；瓶颈层减少计算开销，残差连接支持堆叠。原始 InceptionTime 对多个网络进行集成，缓解单次训练随机性，面向整段时序分类。",
+    "applications": "适用于具有短暂尖峰、较长波群等多种模式尺度的分类问题，可作为工业振动与生理信号分类基线。",
+    "advantages": "无需事先只选一种核尺度；多分支同时捕捉短期和较长模式，集成通常能够改善预测稳定性。",
+    "limitations": "集成增加训练、存储与推理成本；不同采样率下仍需选择合理核长，结果依赖数据划分与调参。",
+    "architecture": [
+      "输入",
+      "1×1 瓶颈",
+      "多尺度 Conv1D 并行",
+      "拼接 + 残差",
+      "池化 / 集成"
+    ],
+    "formula": "H = Concat(Convₖ₁(X), Convₖ₂(X), Convₖ₃(X), PoolBranch(X))",
+    "papers": [
+      {
+        "title": "InceptionTime: Finding AlexNet for Time Series Classification",
+        "authors": "Hassan Ismail Fawaz et al.",
+        "year": 2020,
+        "url": "https://arxiv.org/abs/1909.04939",
+        "kind": "原始论文",
+        "venue": "Data Mining and Knowledge Discovery 34；预印本 2019",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "计算多尺度固定均值卷积并取分支平均，帮助理解核长差异；未实现完整模块的拼接、瓶颈、训练与多网络集成。",
+    "parameterGuide": [
+      "多分支核长决定模式尺度",
+      "瓶颈宽度影响计算量",
+      "集成成员数影响成本与方差"
+    ]
+  },
+  {
+    "id": "rnn",
+    "name": "RNN",
+    "family": "recurrent",
+    "tasks": [
+      "classification",
+      "forecasting",
+      "representation"
+    ],
+    "year": 1990,
+    "tagline": "把过去压缩进递归状态",
+    "principle": "简单循环网络把当前输入与上一步隐藏状态共同映射为新状态，从而在共享参数下顺序积累历史信息。这里采用 Elman 型递归作为学习入口；最终状态或逐步状态可连接分类、预测等任务头。",
+    "applications": "适用于学习递归计算、短期依赖和在线状态更新；实际长序列任务通常需要门控、截断反传或其他结构。",
+    "advantages": "自然表达序列顺序，可处理可变长度输入；流式推理时只需要保留有限维隐藏状态。",
+    "limitations": "长链反向传播容易梯度消失或爆炸；训练计算具有顺序依赖，远距离信息可能在状态中逐步丢失。",
+    "architecture": [
+      "xₜ + hₜ₋₁",
+      "共享仿射变换",
+      "tanh",
+      "隐藏状态 hₜ",
+      "任务头"
+    ],
+    "formula": "hₜ = tanh(Wₓ xₜ + Wₕ hₜ₋₁ + b)",
+    "papers": [
+      {
+        "title": "Finding Structure in Time",
+        "authors": "Jeffrey L. Elman",
+        "year": 1990,
+        "url": "https://doi.org/10.1016/0364-0213(90)90002-E",
+        "kind": "架构源论文",
+        "venue": "Cognitive Science 14(2), 179–211",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "运行简化标量递归，观察记忆强度与饱和；没有学习权重，也未执行反向传播。",
+    "parameterGuide": [
+      "递归权重影响记忆与稳定性",
+      "隐藏维度控制状态容量",
+      "截断反传长度限制训练依赖范围"
+    ]
+  },
+  {
+    "id": "lstm",
+    "name": "LSTM",
+    "family": "recurrent",
+    "tasks": [
+      "classification",
+      "forecasting",
+      "anomaly",
+      "reconstruction"
+    ],
+    "year": 1997,
+    "tagline": "用门控制写入、保留与读取",
+    "principle": "LSTM 维护细胞状态和隐藏状态，借助乘法门控制信息写入与输出，缓解普通 RNN 的长距离训练困难。现代常用版本还包含遗忘门；它是后续扩展，不能把含遗忘门的全部公式都归于 1997 年原文。",
+    "applications": "适用于中长依赖的传感器预测与序列分类；编码器—解码器可重建正常模式，用残差构造异常分数。",
+    "advantages": "显式记忆路径有利于保留跨多个时间步的信息；门值可用于理解输入变化怎样改变状态。",
+    "limitations": "门控增加参数和计算量，时间递推限制训练并行；记忆并非无限，长序列仍需验证有效上下文。",
+    "architecture": [
+      "输入 + 上一状态",
+      "输入门 / 遗忘门",
+      "细胞状态更新",
+      "输出门",
+      "隐藏状态"
+    ],
+    "formula": "cₜ = fₜ ⊙ cₜ₋₁ + iₜ ⊙ gₜ; hₜ = oₜ ⊙ tanh(cₜ)",
+    "papers": [
+      {
+        "title": "Long Short-Term Memory",
+        "authors": "Sepp Hochreiter, Jürgen Schmidhuber",
+        "year": 1997,
+        "url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+        "kind": "原始论文",
+        "venue": "Neural Computation 9(8), 1735–1780",
+        "verified": "2026-12-08"
+      },
+      {
+        "title": "Learning to Forget: Continual Prediction with LSTM",
+        "authors": "Felix A. Gers, Jürgen Schmidhuber, Fred Cummins",
+        "year": 2000,
+        "url": "https://doi.org/10.1162/089976600300015015",
+        "kind": "架构源论文",
+        "venue": "Neural Computation 12(10), 2451–2471",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "计算固定遗忘门、固定输出门的标量细胞，并令输入门为 1−遗忘门；用来观察记忆变化，不是完整 LSTM 的可学习门控。",
+    "parameterGuide": [
+      "遗忘门偏置影响初始记忆",
+      "隐藏单元数决定容量",
+      "序列长度影响反传成本"
+    ]
+  },
+  {
+    "id": "gru",
+    "name": "GRU",
+    "family": "recurrent",
+    "tasks": [
+      "classification",
+      "forecasting",
+      "representation"
+    ],
+    "year": 2014,
+    "tagline": "更紧凑的门控记忆",
+    "principle": "GRU 使用更新门在旧状态与候选状态之间插值，用重置门控制旧信息进入候选状态的程度。它没有独立细胞状态，门结构比常见 LSTM 更简洁；更新门约定在不同文献和库中可能互补，阅读公式时需统一定义。",
+    "applications": "适用于传感器流的预测、分类和序列编码，尤其适合比较相近模型容量下门控复杂度的影响。",
+    "advantages": "相同隐藏维度下通常比常见 LSTM 参数更少；仍能通过门控路径保留历史，易用于流式推理。",
+    "limitations": "简化门控不意味着总是更准确；长历史仍被压缩到有限状态，性能需在相同划分和预算下比较。",
+    "architecture": [
+      "输入 + 状态",
+      "更新门 z / 重置门 r",
+      "候选状态",
+      "状态插值",
+      "输出"
+    ],
+    "formula": "hₜ = (1 − zₜ) ⊙ hₜ₋₁ + zₜ ⊙ h̃ₜ",
+    "papers": [
+      {
+        "title": "Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation",
+        "authors": "Kyunghyun Cho et al.",
+        "year": 2014,
+        "url": "https://arxiv.org/abs/1406.1078",
+        "kind": "原始论文",
+        "venue": "EMNLP 2014",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "计算固定门值的标量状态插值；滑块 z 表示保留旧状态的比例，与上方公式中写入候选状态的 z 互补，即 z_demo = 1−z_formula。",
+    "parameterGuide": [
+      "更新门偏置控制写入速度",
+      "重置门改变候选状态对历史的依赖",
+      "隐藏维度影响容量"
+    ]
+  },
+  {
+    "id": "bilstm",
+    "name": "BiLSTM",
+    "family": "recurrent",
+    "tasks": [
+      "classification",
+      "reconstruction",
+      "representation"
+    ],
+    "year": 2005,
+    "tagline": "同时读取前后文",
+    "principle": "将一个按时间正向运行的 LSTM 与一个反向运行的 LSTM 并列，在每个时间位置拼接或融合两者状态，从而同时利用左右上下文。整段信号可见时适合离线分析；在线预测时必须严格限制可用输入。",
+    "applications": "适用于离线语音或生理信号标注、整段分类和缺失值重建；历史窗口内双向编码也可服务预测。",
+    "advantages": "能够结合事件之前与之后的证据，帮助辨认边界和模糊片段；不必只靠单向状态保存全部上下文。",
+    "limitations": "完整双向输出依赖后续样本，不适合零延迟流式使用；预测任务若混入目标区间会产生未来泄漏。",
+    "architecture": [
+      "整段输入",
+      "正向 LSTM",
+      "反向 LSTM",
+      "双向状态拼接",
+      "逐点 / 序列任务头"
+    ],
+    "formula": "hₜ = Concat(hₜ→, hₜ←)",
+    "papers": [
+      {
+        "title": "Framewise phoneme classification with bidirectional LSTM and other neural network architectures",
+        "authors": "Alex Graves, Jürgen Schmidhuber",
+        "year": 2005,
+        "url": "https://doi.org/10.1016/j.neunet.2005.06.042",
+        "kind": "原始论文",
+        "venue": "Neural Networks 18(5–6), 602–610",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "对固定门控标量 LSTM 的正反向状态取平均；未使用训练权重或拼接读出，且需要整段信号，不能视为无未来信息的在线预测。",
+    "parameterGuide": [
+      "单向隐藏维度影响拼接后的宽度",
+      "融合方式可为拼接或求和",
+      "观察窗口必须遵循任务因果边界"
+    ]
+  },
+  {
+    "id": "tcn",
+    "name": "TCN",
+    "family": "convolution",
+    "tasks": [
+      "forecasting",
+      "classification",
+      "representation"
+    ],
+    "year": 2018,
+    "tagline": "因果、膨胀、残差的组合",
+    "principle": "TCN 将因果卷积、膨胀卷积和残差块组合起来，在保持时间长度的同时扩大历史感受野。每层只读取当前及过去输入，膨胀率通常逐层增长。它可并行处理已知窗口，同时避免预测时访问未来样本。",
+    "applications": "适用于因果时序预测、流式特征提取和整段分类；部署时需匹配训练时的填充与窗口边界约定。",
+    "advantages": "训练对窗口位置可并行；可通过核长和层数精确计算感受野，残差连接便于堆叠较深网络。",
+    "limitations": "有限层数对应有限历史；膨胀采样可能遗漏细节，长感受野与缓存需求、边界填充之间需要权衡。",
+    "architecture": [
+      "输入窗口",
+      "因果膨胀卷积",
+      "激活 / Dropout",
+      "残差块堆叠",
+      "任务头"
+    ],
+    "formula": "R = 1 + Σ_l (k_l − 1)d_l  （每层一个步长 1 的卷积）",
+    "papers": [
+      {
+        "title": "An Empirical Evaluation of Generic Convolutional and Recurrent Networks for Sequence Modeling",
+        "authors": "Shaojie Bai, J. Zico Kolter, Vladlen Koltun",
+        "year": 2018,
+        "url": "https://arxiv.org/abs/1803.01271",
+        "kind": "原始论文",
+        "venue": "arXiv 2018",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "演示简化因果膨胀卷积堆叠与感受野；论文残差块通常含多个卷积，实际感受野需逐层累计。",
+    "parameterGuide": [
+      "核大小 k 与膨胀率 d 决定感受野",
+      "层数控制历史跨度",
+      "残差块内卷积数量也影响感受野"
+    ]
+  },
+  {
+    "id": "causal",
+    "name": "因果卷积",
+    "family": "convolution",
+    "tasks": [
+      "forecasting",
+      "representation"
+    ],
+    "year": 2016,
+    "tagline": "确保输出只读取已知历史",
+    "principle": "因果卷积限制时间 t 的输出只使用 t 及之前的输入，通常用左侧填充实现，是预测和生成模型的重要构件。若要以同一位置输出生成 xₜ，则还需移位或严格掩码，避免直接读到目标本身。WaveNet 是代表性架构来源。",
+    "applications": "适用于下一步预测、音频自回归生成和在线传感器处理；评估时应明确输入与预测目标的时间对齐。",
+    "advantages": "因果约束清晰、可通过扰动未来输入验证；保留卷积权重共享和窗口并行计算的优点。",
+    "limitations": "因果性只限制信息流，不保证预测准确；左侧零填充会影响序列开头，严格因果与一般因果不可混用。",
+    "architecture": [
+      "历史输入",
+      "仅左侧填充",
+      "Conv1D",
+      "时间对齐 / 移位",
+      "输出"
+    ],
+    "formula": "yₜ = Σₖ₌₀ᴷ⁻¹ wₖ xₜ₋ₖ",
+    "papers": [
+      {
+        "title": "WaveNet: A Generative Model for Raw Audio",
+        "authors": "Aaron van den Oord et al.",
+        "year": 2016,
+        "url": "https://arxiv.org/abs/1609.03499",
+        "kind": "架构源论文",
+        "venue": "arXiv 2016",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "计算仅依赖过去的卷积响应；若用于预测下一点，必须把输出与 xₜ₊₁ 对齐，不能当作完整 WaveNet。",
+    "parameterGuide": [
+      "核大小决定连续历史跨度",
+      "是否包含当前点取决于任务定义",
+      "填充策略影响边界输出"
+    ]
+  },
+  {
+    "id": "dilated",
+    "name": "膨胀卷积",
+    "family": "convolution",
+    "tasks": [
+      "forecasting",
+      "classification",
+      "representation"
+    ],
+    "year": 2016,
+    "tagline": "间隔采样扩大感受野",
+    "principle": "在卷积核相邻采样位置之间引入间隔 d，使同样数量的权重覆盖更长的时间范围。多层使用不同膨胀率可扩大感受野；膨胀本身不意味着因果，只有配合左侧采样或掩码才满足因果约束。",
+    "applications": "适用于长范围波形模式、声学序列和多尺度传感器特征；常与普通卷积、残差连接配合使用。",
+    "advantages": "无需线性增加核参数就能覆盖更长历史；不同膨胀率形成分层尺度，计算量相对容易控制。",
+    "limitations": "较大间隔可能跳过窄脉冲，出现采样栅格效应；需结合多层和不同尺度避免信息盲区。",
+    "architecture": [
+      "输入",
+      "间隔 d 的采样点",
+      "共享卷积核",
+      "多膨胀率堆叠",
+      "特征"
+    ],
+    "formula": "yₜ = Σₖ₌₀ᴷ⁻¹ wₖ xₜ₋d·ₖ; R = 1 + (K − 1)d",
+    "papers": [
+      {
+        "title": "WaveNet: A Generative Model for Raw Audio",
+        "authors": "Aaron van den Oord et al.",
+        "year": 2016,
+        "url": "https://arxiv.org/abs/1609.03499",
+        "kind": "架构源论文",
+        "venue": "arXiv 2016",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "改变膨胀间隔，直接观察采样覆盖与响应；本实验采用因果形式，不代表所有膨胀卷积都因果。",
+    "parameterGuide": [
+      "膨胀率 d 控制采样间隔",
+      "核大小 K 决定采样点数",
+      "层间膨胀组合影响覆盖连续性"
+    ]
+  },
+  {
+    "id": "attention",
+    "name": "Self-Attention",
+    "family": "attention",
+    "tasks": [
+      "forecasting",
+      "classification",
+      "representation",
+      "reconstruction"
+    ],
+    "year": 2017,
+    "tagline": "按内容相关性汇聚信息",
+    "principle": "将输入映射为 Query、Key 和 Value，通过缩放点积计算位置之间的相似度，再用 softmax 权重汇聚值向量。Transformer 结合多头注意力、位置编码、前馈层和残差连接；注意力算子本身不自动编码时间顺序。",
+    "applications": "适用于需要长距离依赖和跨片段交互的建模；预测时根据输出方式使用因果掩码或只编码已知历史。",
+    "advantages": "单层即可连接相距较远的位置，训练可并行；注意力矩阵直观展示特定输入下的信息汇聚权重。",
+    "limitations": "标准注意力矩阵的内存随长度平方增长；权重不能直接解释因果重要性，位置与掩码设计影响结果。",
+    "architecture": [
+      "输入嵌入",
+      "Q / K / V",
+      "缩放点积",
+      "Softmax 权重",
+      "加权汇聚"
+    ],
+    "formula": "Attention(Q,K,V) = softmax(QKᵀ / √dₖ)V",
+    "papers": [
+      {
+        "title": "Attention Is All You Need",
+        "authors": "Ashish Vaswani et al.",
+        "year": 2017,
+        "url": "https://arxiv.org/abs/1706.03762",
+        "kind": "架构源论文",
+        "venue": "NeurIPS 2017",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "先按 8 点取分块均值，以均值和相邻差分构造 Q/K，再计算缩放单头注意力；没有学习投影，输出是聚合特征而非预测。",
+    "parameterGuide": [
+      "温度影响权重集中程度",
+      "头数与维度影响表征容量",
+      "因果掩码限定可访问位置"
+    ]
+  },
+  {
+    "id": "informer",
+    "name": "Informer",
+    "family": "attention",
+    "tasks": [
+      "forecasting"
+    ],
+    "year": 2021,
+    "tagline": "用稀疏注意力处理长输入",
+    "principle": "Informer 的 ProbSparse 注意力优先处理具有显著注意力分布的查询，结合编码器蒸馏逐层缩短序列，并用生成式解码器一次输出预测区间。其稀疏机制是按查询选择，不应简单等同于给每个查询只保留最大的若干键。",
+    "applications": "适用于长输入、长预测窗口的能源、交通和气象序列；应同时比较简单线性及季节性基线。",
+    "advantages": "通过查询选择和序列压缩降低长输入的计算与内存负担；一次性多步解码避免逐点推理循环。",
+    "limitations": "稀疏近似和蒸馏可能丢失局部变化；误差依赖数据周期与分布，论文优势不保证在所有新数据上成立。",
+    "architecture": [
+      "时间嵌入",
+      "ProbSparse Attention",
+      "编码器蒸馏",
+      "生成式解码器",
+      "多步预测"
+    ],
+    "formula": "M(qᵢ,K) = log Σⱼ exp(qᵢkⱼᵀ/√d) − meanⱼ(qᵢkⱼᵀ/√d)",
+    "papers": [
+      {
+        "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+        "authors": "Haoyi Zhou et al.",
+        "year": 2021,
+        "url": "https://arxiv.org/abs/2012.07436",
+        "kind": "原始论文",
+        "venue": "AAAI 2021；预印本 2020",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "按注意力行中最大权重与均值之差选择活跃查询，其余行采用均匀上下文；这是查询稀疏教学近似，未实现原始 ProbSparse 的采样与稀疏度估计。",
+    "parameterGuide": [
+      "稀疏因子控制查询预算",
+      "蒸馏层数控制长度压缩",
+      "预测步长决定输出范围"
+    ]
+  },
+  {
+    "id": "autoformer",
+    "name": "Autoformer",
+    "family": "attention",
+    "tasks": [
+      "forecasting"
+    ],
+    "year": 2021,
+    "tagline": "分解趋势，按周期聚合",
+    "principle": "Autoformer 在网络内部反复分解趋势与季节部分，用 Auto-Correlation 发现周期性滞后，再按相关强度汇聚移位后的子序列。它以子序列周期依赖替代逐点自注意力；分解是网络组成部分，而不只是一次预处理。",
+    "applications": "适用于存在稳定周期和缓慢趋势的长预测任务，例如能源与交通；应检查周期在训练和测试间是否改变。",
+    "advantages": "显式利用趋势和季节结构，周期滞后具有直观含义；相关运算可借助频域方法加速。",
+    "limitations": "弱周期、突变和多变周期数据可能不符合其归纳偏置；移动平均窗口和边界处理会影响趋势分解。",
+    "architecture": [
+      "输入",
+      "趋势 / 季节分解",
+      "Auto-Correlation",
+      "滞后子序列聚合",
+      "趋势与季节合成"
+    ],
+    "formula": "X = Trend(X) + Seasonal(X); R(τ) = Σₜ Qₜ Kₜ₋τ",
+    "papers": [
+      {
+        "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+        "authors": "Haixu Wu, Jiehui Xu, Jianmin Wang, Mingsheng Long",
+        "year": 2021,
+        "url": "https://arxiv.org/abs/2106.13008",
+        "kind": "原始论文",
+        "venue": "NeurIPS 2021",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "对已观测整段序列分解趋势，计算循环自相关并聚合移位季节项；输出是离线重构，不是未来预测，也没有训练编码器—解码器。",
+    "parameterGuide": [
+      "移动平均窗口改变趋势平滑度",
+      "保留滞后数决定周期聚合范围",
+      "输入长度影响可辨认周期"
+    ]
+  },
+  {
+    "id": "fedformer",
+    "name": "FEDformer",
+    "family": "attention",
+    "tasks": [
+      "forecasting"
+    ],
+    "year": 2022,
+    "tagline": "在频域中筛选全局结构",
+    "principle": "FEDformer 将趋势—季节分解与频域增强模块结合，在 Fourier 或小波表示中处理选定的模式，再映射回时间域。它利用频域稀疏性降低长序列交互开销；完整方法包含可学习变换，并不是简单保留低频后逆变换。",
+    "applications": "适用于具有可压缩频谱和多尺度规律的长序列预测；可结合频谱检查理解周期分量与趋势变化。",
+    "advantages": "频域表示有助于提取全局周期结构，配合模式选择可降低计算；分解模块区分整体趋势和局部变化。",
+    "limitations": "模式选择可能遗漏短时事件或高频信息；非平稳序列的频谱会变化，不能把低通效果等同于预测能力。",
+    "architecture": [
+      "分解",
+      "Fourier / Wavelet 变换",
+      "频域增强与交互",
+      "逆变换",
+      "趋势合成 / 预测"
+    ],
+    "formula": "Z = F(X); Z′ = FrequencyBlock(Z); Y = F⁻¹(Z′)",
+    "papers": [
+      {
+        "title": "FEDformer: Frequency Enhanced Decomposed Transformer for Long-term Series Forecasting",
+        "authors": "Tian Zhou, Ziqing Ma, Qingsong Wen, Xue Wang, Liang Sun, Rong Jin",
+        "year": 2022,
+        "url": "https://arxiv.org/abs/2201.12740",
+        "kind": "原始论文",
+        "venue": "ICML 2022",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "用离散傅里叶变换保留 DC 与低频模态并重构，误差相对合成干净真值计算；未实现论文的随机频率选择和学习模块，不是预测分数。",
+    "parameterGuide": [
+      "保留模式数影响压缩程度",
+      "Fourier 与小波具有不同局部性",
+      "分解窗口控制趋势尺度"
+    ]
+  },
+  {
+    "id": "patchtst",
+    "name": "PatchTST",
+    "family": "attention",
+    "tasks": [
+      "forecasting",
+      "representation"
+    ],
+    "year": 2023,
+    "tagline": "把一段信号作为一个 token",
+    "principle": "PatchTST 将每个变量的时间序列切成可重叠的短片段，用片段嵌入作为 Transformer token。通道独立策略让不同变量共享嵌入和编码器权重，保留局部形态并减少 token 数；还可用掩码片段进行自监督预训练。",
+    "applications": "适用于多变量长预测和掩码预训练；对含局部连续形态、需要更长历史窗口的信号尤其值得比较。",
+    "advantages": "分块减少注意力矩阵规模并保留局部上下文；共享权重能够利用多个通道的训练样本。",
+    "limitations": "原始通道独立设置不显式建模通道间依赖；过大的 patch 可能模糊瞬态事件，步长影响重叠与成本。",
+    "architecture": [
+      "逐通道序列",
+      "Patching",
+      "共享线性嵌入",
+      "Transformer Encoder",
+      "预测 / 预训练头"
+    ],
+    "formula": "N = floor((L − P)/S) + 1  （无末端补齐）",
+    "papers": [
+      {
+        "title": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
+        "authors": "Yuqi Nie, Nam H. Nguyen, Phanwadee Sinthong, Jayant Kalagnanam",
+        "year": 2023,
+        "url": "https://arxiv.org/abs/2211.14730",
+        "kind": "原始论文",
+        "venue": "ICLR 2023；预印本 2022",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "改变不重叠 Patch 长度，用均值与差分构造 token 并计算注意力；未实现可学习嵌入、通道独立训练、掩码预训练和预测头。",
+    "parameterGuide": [
+      "Patch 长度 P 控制局部上下文",
+      "步长 S 控制重叠",
+      "输入长度 L 影响历史覆盖与 token 数"
+    ]
+  },
+  {
+    "id": "itransformer",
+    "name": "iTransformer",
+    "family": "attention",
+    "tasks": [
+      "forecasting"
+    ],
+    "year": 2024,
+    "tagline": "让变量成为注意力 token",
+    "principle": "iTransformer 将每个变量的一段历史嵌入成 token，在变量维度做注意力来学习变量之间的关系，再用逐 token 前馈网络变换时间信息。它改变的是 token 所代表的轴，而不是把时间顺序简单反转。",
+    "applications": "适用于多传感器、多变量预测，尤其适合检查变量间相关结构；不同量纲和采样对齐仍需正确处理。",
+    "advantages": "明确分离变量间交互与单变量历史表征；变量数量较小时，注意力成本不再由时间点数量平方主导。",
+    "limitations": "变量数量很多时仍可能产生高交互成本；相关关系并不等于物理因果，单变量任务缺少跨变量收益。",
+    "architecture": [
+      "多变量历史矩阵",
+      "每个变量一个 token",
+      "变量间 Attention",
+      "逐变量 FFN",
+      "预测投影"
+    ],
+    "formula": "X ∈ Rᴸˣᶜ → Tokens ∈ Rᶜˣᵈ → Attention ∈ Rᶜˣᶜ",
+    "papers": [
+      {
+        "title": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+        "authors": "Yong Liu et al.",
+        "year": 2024,
+        "url": "https://arxiv.org/abs/2310.06625",
+        "kind": "原始论文",
+        "venue": "ICLR 2024；预印本 2023",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "以合成多通道信号计算变量间相似度，理解 token 轴变化；不是训练后的 iTransformer 注意力或预测。",
+    "parameterGuide": [
+      "历史长度影响变量嵌入",
+      "变量数决定注意力矩阵大小",
+      "嵌入维度控制时间信息压缩"
+    ]
+  },
+  {
+    "id": "timesnet",
+    "name": "TimesNet",
+    "family": "multiscale",
+    "tasks": [
+      "forecasting",
+      "classification",
+      "anomaly",
+      "reconstruction"
+    ],
+    "year": 2023,
+    "tagline": "沿周期把一维序列折成二维",
+    "principle": "TimesNet 利用频谱寻找主要周期，按周期把一维序列重排为二维张量，将周期内变化和跨周期变化放在不同轴上。二维 Inception 模块提取模式后，按周期重要性融合；不同任务通过专门的输入与输出头适配。",
+    "applications": "覆盖预测、分类、缺失值填补和异常检测等任务；适合探索存在多个周期或重复局部形态的信号。",
+    "advantages": "二维结构同时表达周期内与周期间模式，可复用成熟二维卷积模块；同一骨干便于跨任务比较。",
+    "limitations": "周期估计在短窗口、噪声和非周期突变下可能不稳定；补齐与重排会影响边界，通用骨干不等于无需适配。",
+    "architecture": [
+      "FFT 周期发现",
+      "按周期重排为 2D",
+      "二维 Inception",
+      "逆重排",
+      "多周期加权融合"
+    ],
+    "formula": "pᵢ ≈ T / fᵢ; X²ᴰᵢ = Reshape(Pad(X), pᵢ, ceil(T/pᵢ))",
+    "papers": [
+      {
+        "title": "TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis",
+        "authors": "Haixu Wu, Tengge Hu, Yong Liu, Hang Zhou, Jianmin Wang, Mingsheng Long",
+        "year": 2023,
+        "url": "https://arxiv.org/abs/2210.02186",
+        "kind": "原始论文",
+        "venue": "ICLR 2023；预印本 2022",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "手动选择单个周期，将序列折叠后做二维均值平滑；没有 FFT 周期发现、多周期融合或可学习卷积，尾部显示补齐不参与聚合。",
+    "parameterGuide": [
+      "Top-k 周期数影响多周期融合",
+      "卷积核规模控制二维邻域",
+      "窗口长度限制频率分辨率"
+    ]
+  },
+  {
+    "id": "s4",
+    "name": "S4",
+    "family": "ssm",
+    "tasks": [
+      "classification",
+      "forecasting",
+      "representation"
+    ],
+    "year": 2022,
+    "tagline": "用结构化状态保存长程记忆",
+    "principle": "从连续状态空间方程出发，将动态系统离散化为递推或卷积。S4 对状态矩阵采用特殊结构参数化，使长卷积核能高效计算；训练可并行，推理可逐点更新状态。在深度网络中叠加非线性层后，可学习复杂的长程信号关系。",
+    "applications": "长采样序列、音频和长程分类；作为编码骨干时可接预测头。适合关注长上下文且需要流式推理的任务。",
+    "advantages": "状态压缩使逐点推理无需保留全部历史；递推和卷积两种视角有助于连接控制理论与深度学习。",
+    "limitations": "结构化矩阵与离散化实现较复杂；原始核心为时不变系统，输入相关的动态选择能力有限。",
+    "architecture": [
+      "输入投影",
+      "结构化 SSM",
+      "非线性与残差",
+      "任务输出头"
+    ],
+    "formula": "hₜ = Āhₜ₋₁ + B̄xₜ； yₜ = Chₜ + Dxₜ",
+    "papers": [
+      {
+        "title": "Efficiently Modeling Long Sequences with Structured State Spaces",
+        "authors": "Albert Gu, Karan Goel, Christopher Ré",
+        "year": 2022,
+        "url": "https://arxiv.org/abs/2111.00396",
+        "kind": "原始论文",
+        "venue": "ICLR 2022；预印本 2021",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "演示稳定线性状态递推与记忆衰减；未实现 S4 的 DPLR 参数化、HiPPO 初始化和完整训练。"
+  },
+  {
+    "id": "mamba",
+    "name": "Mamba",
+    "family": "ssm",
+    "tasks": [
+      "classification",
+      "forecasting",
+      "representation"
+    ],
+    "year": 2024,
+    "tagline": "让状态更新随输入选择信息",
+    "principle": "在状态空间模型中让步长及部分输入、输出映射依赖当前输入，使模型能够选择保留或遗忘信息。Mamba 将选择性 SSM 与局部卷积、门控和残差组成模块，采用面向硬件的扫描算法处理长序列，而不构建完整注意力矩阵。",
+    "applications": "高采样率信号与长上下文序列建模，可经任务头适配分类或预测；时序应用还需选择变量组织方式。",
+    "advantages": "序列维计算量线性增长，流式推理保留有限状态；输入驱动的选择机制比固定动态更灵活。",
+    "limitations": "线性复杂度不保证所有设备上更快；内容压缩可能丢失细节，效果取决于任务、训练数据与实现。",
+    "architecture": [
+      "输入投影",
+      "局部卷积 + SiLU",
+      "选择性 SSM 扫描",
+      "门控与残差"
+    ],
+    "formula": "hₜ = Ā(xₜ)hₜ₋₁ + B̄(xₜ)xₜ； yₜ = C(xₜ)hₜ",
+    "papers": [
+      {
+        "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+        "authors": "Albert Gu, Tri Dao",
+        "year": 2024,
+        "url": "https://arxiv.org/abs/2312.00752",
+        "kind": "原始论文",
+        "venue": "COLM 2024；预印本 2023",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "手工构造输入依赖的标量保留系数，计算加权递归；它解释选择性状态更新，不含完整 Mamba 的参数化、局部卷积、门控网络和训练权重。"
+  },
+  {
+    "id": "timemachine",
+    "name": "TimeMachine",
+    "family": "ssm",
+    "tasks": [
+      "forecasting"
+    ],
+    "year": 2024,
+    "tagline": "面向多变量预测的 Mamba 变体",
+    "principle": "将 Mamba 适配到多变量长期预测，通过不同尺度的嵌入构造局部和全局上下文。四个 Mamba 模块协同处理信息，并支持通道混合或通道独立的组织方式，使状态选择与时间序列的尺度结构结合。",
+    "applications": "电力、气象和工业多传感器长期预测；适合比较通道独立与变量交互对预测的影响。",
+    "advantages": "结合多尺度信息与选择性状态更新，提供 Transformer 之外的长序列预测架构参考。",
+    "limitations": "变量交互策略及嵌入尺度需要调参；基准数据上的表现不能直接外推到任意传感器或非平稳场景。",
+    "architecture": [
+      "归一化",
+      "多尺度嵌入",
+      "四个 Mamba 模块",
+      "投影与反归一化"
+    ],
+    "formula": "ŷ = Projection(Mamba₁…₄(Embedₗ(x), Embedɡ(x)))",
+    "papers": [
+      {
+        "title": "TimeMachine: A Time Series is Worth 4 Mambas for Long-term Forecasting",
+        "authors": "Md Atik Ahamed, Qiang Cheng",
+        "year": 2024,
+        "url": "https://arxiv.org/abs/2403.09898",
+        "kind": "原始论文",
+        "venue": "ECAI 2024",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "融合细尺度与池化粗尺度的标量选择性状态；粗尺度池化会读取块内后续点，这是离线特征实验，不是因果预测或四个 Mamba 模块的复现。"
+  },
+  {
+    "id": "dlinear",
+    "name": "DLinear",
+    "family": "multiscale",
+    "tasks": [
+      "forecasting"
+    ],
+    "year": 2023,
+    "tagline": "趋势与余项，各用一个线性映射",
+    "principle": "先以移动平均把历史序列分成趋势与季节性余项，再分别用线性层将历史窗口映射到预测窗口，最后将两路预测相加。这里的余项并不一定是严格周期信号；简洁结构使其成为检验复杂预测模型是否有增益的重要基线。",
+    "applications": "等间隔、多变量长期预测；尤其适合作为新架构实验中的低成本对照，检验趋势与周期结构。",
+    "advantages": "参数量和训练开销较小，结构清晰；有助于发现复杂模型相对简单线性映射的真实收益。",
+    "limitations": "表达非线性机制和跨变量交互的能力有限；移动平均窗口及训练分布会影响泛化效果。",
+    "architecture": [
+      "历史窗口",
+      "移动平均分解",
+      "趋势线性层 + 余项线性层",
+      "相加得到预测"
+    ],
+    "formula": "T = MovingAvg(x)，S = x − T； ŷ = WₜT + WₛS",
+    "papers": [
+      {
+        "title": "Are Transformers Effective for Time Series Forecasting?",
+        "authors": "Ailing Zeng, Muxi Chen, Lei Zhang, Qiang Xu",
+        "year": 2023,
+        "url": "https://arxiv.org/abs/2205.13504",
+        "kind": "原始论文",
+        "venue": "AAAI 2023；预印本 2022",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "仅在前 96 点上平滑并拟合线性趋势，再外推后 32 点；不预测季节余项，也不学习 DLinear 的两个投影矩阵，误差属于该教学基线。"
+  },
+  {
+    "id": "nbeats",
+    "name": "N-BEATS",
+    "family": "multiscale",
+    "tasks": [
+      "forecasting"
+    ],
+    "year": 2020,
+    "tagline": "用残差堆栈逐步解释历史与未来",
+    "principle": "每个全连接块同时输出对历史的解释 backcast 和未来的预测 forecast。历史解释从输入残差中扣除，未来预测逐块相加。可解释版本使用趋势多项式与季节傅里叶基；通用版本则学习自由基函数。",
+    "applications": "单变量点预测及多条序列的全局训练；适合观察趋势、周期基函数怎样组成预测。",
+    "advantages": "无需循环或注意力结构即可形成强预测基线；可解释配置能分开展示趋势与季节贡献。",
+    "limitations": "原版主要针对单变量预测；通用版本并不自动可解释，固定窗口和外生变量需要额外设计。",
+    "architecture": [
+      "历史残差",
+      "MLP 块",
+      "Backcast 扣除",
+      "Forecast 累加"
+    ],
+    "formula": "rₗ₊₁ = rₗ − bₗ； ŷ = Σₗ fₗ",
+    "papers": [
+      {
+        "title": "N-BEATS: Neural basis expansion analysis for interpretable time series forecasting",
+        "authors": "Boris N. Oreshkin, Dmitri Carpov, Nicolas Chapados, Yoshua Bengio",
+        "year": 2020,
+        "url": "https://arxiv.org/abs/1905.10437",
+        "kind": "原始论文",
+        "venue": "ICLR 2020；预印本 2019",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "仅用前 96 点通过最小二乘拟合趋势多项式与 Fourier 基再外推；没有神经网络系数生成、backcast 残差堆栈或多块预测相加。"
+  },
+  {
+    "id": "nhits",
+    "name": "N-HiTS",
+    "family": "multiscale",
+    "tasks": [
+      "forecasting"
+    ],
+    "year": 2023,
+    "tagline": "在不同分辨率上拼接长期预测",
+    "principle": "通过多速率池化让不同块观察不同分辨率的历史，再预测少量系数并用层次插值生成长预测窗口。各块以残差方式分解输入、叠加预测，从而把不同频率和尺度的信息组合起来，控制长预测窗口的计算成本。",
+    "applications": "长期点预测、电力负荷及需求序列；适合对比粗尺度趋势与细尺度变化的贡献。",
+    "advantages": "多速率采样降低计算开销，插值能用较少输出系数表示较长预测区间，强调尺度结构。",
+    "limitations": "插值的平滑先验可能弱化尖峰；池化尺度与预测跨度需要匹配，不能保证捕捉所有高频变化。",
+    "architecture": [
+      "多速率池化",
+      "MLP 残差块",
+      "低维预测系数",
+      "层次插值与相加"
+    ],
+    "formula": "ŷ = Σₗ Interpolate(θₗ, H)",
+    "papers": [
+      {
+        "title": "N-HiTS: Neural Hierarchical Interpolation for Time Series Forecasting",
+        "authors": "Cristian Challu, Kin G. Olivares, Boris N. Oreshkin, Federico Garza, Max Mergenthaler-Canseco, Artur Dubrawski",
+        "year": 2023,
+        "url": "https://arxiv.org/abs/2201.12886",
+        "kind": "原始论文",
+        "venue": "AAAI 2023；预印本 2022",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "改变粗尺度池化间隔，用历史末尾两个块均值的斜率线性外推；没有层次预测插值和残差网络，指标不代表 N-HiTS 模型能力。"
+  },
+  {
+    "id": "stgcn",
+    "name": "STGCN",
+    "family": "graph",
+    "tasks": [
+      "forecasting"
+    ],
+    "year": 2018,
+    "tagline": "沿时间卷积，沿传感器图传播",
+    "principle": "把传感器或路段看作图节点，用邻接关系表达空间依赖。在一个时空块内，将图卷积夹在两层门控时间卷积之间，分别捕捉节点间关联和时间变化。图结构来自先验拓扑，节点特征随时间更新。",
+    "applications": "有明确网络拓扑的交通、设备与多传感器预测；构图前应检查连接是否具有物理或统计意义。",
+    "advantages": "同时利用时间结构和节点关系；全卷积结构可并行训练，较规则网格更适合不规则拓扑。",
+    "limitations": "依赖图的质量，错误连接可能传播噪声；固定邻接难以表达随工况变化的动态关系。",
+    "architecture": [
+      "多节点历史",
+      "门控时间卷积",
+      "图卷积",
+      "时间卷积与预测头"
+    ],
+    "formula": "H′ = Σₖ θₖ Tₖ(L̃)H",
+    "papers": [
+      {
+        "title": "Spatio-Temporal Graph Convolutional Networks: A Deep Learning Framework for Traffic Forecasting",
+        "authors": "Bing Yu, Haoteng Yin, Zhanxing Zhu",
+        "year": 2018,
+        "url": "https://arxiv.org/abs/1709.04875",
+        "kind": "原始论文",
+        "venue": "IJCAI 2018；预印本 2017",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "演示小型传感器图的邻域聚合；未实现完整 Chebyshev 图滤波、门控时间网络或监督训练。"
+  },
+  {
+    "id": "graphwavenet",
+    "name": "Graph WaveNet",
+    "family": "graph",
+    "tasks": [
+      "forecasting"
+    ],
+    "year": 2019,
+    "tagline": "学习隐含连接，再扩大时间感受野",
+    "principle": "把节点嵌入映射为自适应邻接矩阵，以补足预定义图遗漏的关系；再结合图卷积与膨胀因果时间卷积。时间感受野随层数扩大，图传播使各节点能够利用其他传感器的信息，形成端到端时空预测网络。",
+    "applications": "交通与相关多传感器预测；适合拓扑不完整、需要比较已知连接和数据驱动关系的场景。",
+    "advantages": "可学习潜在节点关联，膨胀卷积扩大历史覆盖；兼容已知图与自适应图两种信息。",
+    "limitations": "学习到的边不等于因果关系；密集自适应邻接带来节点维开销，分布漂移可能破坏关联。",
+    "architecture": [
+      "节点嵌入",
+      "自适应邻接矩阵",
+      "膨胀时间卷积 + 图传播",
+      "残差与预测"
+    ],
+    "formula": "A_adp = Softmax(ReLU(E₁E₂ᵀ))",
+    "papers": [
+      {
+        "title": "Graph WaveNet for Deep Spatial-Temporal Graph Modeling",
+        "authors": "Zonghan Wu, Shirui Pan, Guodong Long, Jing Jiang, Chengqi Zhang",
+        "year": 2019,
+        "url": "https://arxiv.org/abs/1906.00121",
+        "kind": "原始论文",
+        "venue": "IJCAI 2019",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "演示关系权重对节点聚合的影响；图权重是教学构造，不是通过完整 Graph WaveNet 训练学得的拓扑。"
+  },
+  {
+    "id": "contrastive",
+    "name": "TNC · 对比学习",
+    "family": "selfsupervised",
+    "tasks": [
+      "representation",
+      "classification"
+    ],
+    "year": 2021,
+    "tagline": "让相近动态状态具有相近表示",
+    "principle": "Temporal Neighborhood Coding 利用局部生成过程相对平滑的假设，从时间邻域内抽取相关片段，与远处片段区分。通过去偏对比目标处理潜在假负样本，使编码器在缺少人工标签时学习可迁移的动态状态表示。",
+    "applications": "标签稀少的生理与工业序列，用表示进行聚类或训练小型分类头；邻域定义需适合信号机制。",
+    "advantages": "利用大量无标签序列，正负样本构造体现时间局部性；可以减少对逐点标注的依赖。",
+    "limitations": "时间相近未必语义相同，远处也可能重复同一状态；邻域宽度与非平稳变化会影响学习目标。",
+    "architecture": [
+      "锚点窗口",
+      "邻近与远处窗口",
+      "共享编码器",
+      "去偏对比目标"
+    ],
+    "formula": "相关窗口表示靠近；非邻域窗口通过去偏目标区分",
+    "papers": [
+      {
+        "title": "Unsupervised Representation Learning for Time Series with Temporal Neighborhood Coding",
+        "authors": "Sana Tonekaboni, Danny Eytan, Anna Goldenberg",
+        "year": 2021,
+        "url": "https://arxiv.org/abs/2106.00750",
+        "kind": "原始论文",
+        "venue": "ICLR 2021",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "对同一信号加噪得到两个视图，用手工池化特征计算四个窗口的余弦相似度与 InfoNCE；没有 TNC 邻域采样、去偏目标或编码器训练。"
+  },
+  {
+    "id": "masked",
+    "name": "掩码重建",
+    "family": "selfsupervised",
+    "tasks": [
+      "reconstruction",
+      "representation"
+    ],
+    "year": 2023,
+    "tagline": "遮住一部分信号，从上下文重建",
+    "principle": "把序列的一部分点或片段遮蔽，编码器只能利用可见上下文，重建头预测被遮住的数值，损失通常只在掩码位置计算。PatchTST 的预训练版本用片段级掩码学习表示；这是代表性实现，不是掩码学习的起源。",
+    "applications": "缺失值恢复与无标签预训练；需要选择符合缺失机制的随机掩码或连续片段掩码。",
+    "advantages": "监督信号来自序列本身；片段遮蔽能减少只靠相邻点复制完成任务的捷径。",
+    "limitations": "重建误差低不必然意味着分类表示好；随机缺失与真实设备掉线的分布可能不同。",
+    "architecture": [
+      "序列分块",
+      "掩码部分片段",
+      "上下文编码",
+      "重建头与掩码损失"
+    ],
+    "formula": "L = (1 / |M|) Σₜ∈M (xₜ − x̂ₜ)²",
+    "papers": [
+      {
+        "title": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
+        "authors": "Yuqi Nie, Nam H. Nguyen, Phanwadee Sinthong, Jayant Kalagnanam",
+        "year": 2023,
+        "url": "https://arxiv.org/abs/2211.14730",
+        "kind": "权威论文",
+        "venue": "ICLR 2023；预印本 2022",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "本实验以可见邻域插值演示掩码与重建误差；不是 Transformer 推理，不代表 PatchTST 预训练性能。"
+  },
+  {
+    "id": "ts2vec",
+    "name": "TS2Vec",
+    "family": "selfsupervised",
+    "tasks": [
+      "representation",
+      "classification",
+      "forecasting",
+      "anomaly"
+    ],
+    "year": 2022,
+    "tagline": "从时间点到整段序列的层次表示",
+    "principle": "对增强后的上下文视图使用膨胀卷积编码器，学习时间戳级表示，并在不同池化尺度上施加实例与时间对比目标。表示可聚合成任意子序列的向量，再供分类、回归预测或异常评分使用。",
+    "applications": "无标签预训练后接轻量任务头；同时需要点级异常分析与整段分类表示的序列任务。",
+    "advantages": "一个编码器可输出不同语义尺度的表示；层次对比把局部上下文与整体序列特征结合。",
+    "limitations": "增强、负样本与池化会改变所保留的信息；下游评估仍需要独立训练/验证划分，避免时间泄漏。",
+    "architecture": [
+      "两种增强上下文",
+      "共享膨胀 CNN",
+      "层次池化",
+      "时间 + 实例对比"
+    ],
+    "formula": "L = Σₛ (L_instance⁽ˢ⁾ + L_temporal⁽ˢ⁾)",
+    "papers": [
+      {
+        "title": "TS2Vec: Towards Universal Representation of Time Series",
+        "authors": "Zhihan Yue, Yujing Wang, Juanyong Duan, Tianmeng Yang, Congrui Huang, Yunhai Tong, Bixiong Xu",
+        "year": 2022,
+        "url": "https://arxiv.org/abs/2106.10466",
+        "kind": "原始论文",
+        "venue": "AAAI 2022；预印本 2021",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "每次以一个可调池化尺度计算窗口相似度与示例 InfoNCE；未联合多个层级目标，也没有 TS2Vec 的膨胀卷积编码器和训练。"
+  },
+  {
+    "id": "tst",
+    "name": "TST",
+    "family": "selfsupervised",
+    "tasks": [
+      "representation",
+      "classification",
+      "reconstruction"
+    ],
+    "year": 2021,
+    "tagline": "用 Transformer 重建被遮蔽的多变量信号",
+    "principle": "将多变量时间步投影到隐空间，加入位置信息后交给 Transformer 编码器。通过遮蔽序列数值并预测被遮蔽部分进行预训练，再把编码表示用于分类或回归。这里的 TST 特指 Zerveas 等人的框架。",
+    "applications": "多变量序列分类、回归与表示预训练；当标注有限但无标签记录较多时可考虑该流程。",
+    "advantages": "自注意力可联系远距离时间步，统一编码器能复用于不同监督任务；掩码任务减少标注依赖。",
+    "limitations": "注意力通常具有平方序列开销；位置编码、归一化和掩码方式影响效果，重建不等同因果预测。",
+    "architecture": [
+      "多变量投影 + 位置编码",
+      "掩码输入",
+      "Transformer Encoder",
+      "重建或任务头"
+    ],
+    "formula": "Z = Encoder(Mask(X)W + P)； L = MSE_masked",
+    "papers": [
+      {
+        "title": "A Transformer-based Framework for Multivariate Time Series Representation Learning",
+        "authors": "George Zerveas, Srideepika Jayaraman, Dhaval Patel, Anuradha Bhamidipaty, Carsten Eickhoff",
+        "year": 2021,
+        "url": "https://doi.org/10.1145/3447548.3467401",
+        "kind": "原始论文",
+        "venue": "KDD 2021；预印本 arXiv:2010.02803",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "对被遮蔽点按时间距离加权可见值进行重建，极小权重和时回退到插值；固定时间核不等同于 TST 的内容注意力或训练编码器。"
+  },
+  {
+    "id": "chronos",
+    "name": "Chronos",
+    "family": "foundation",
+    "tasks": [
+      "forecasting"
+    ],
+    "year": 2024,
+    "tagline": "把连续数值变成可预测的 token",
+    "principle": "原始 Chronos 对序列进行尺度归一化和数值量化，把连续观测映射到离散词表，再用基于 T5 的模型学习 token 分布。预训练混合真实与合成序列，推理时采样未来 token 并反量化，得到概率预测样本。",
+    "applications": "跨数据集零样本预测的候选基线；在自己的领域数据上仍需检查尺度、采样频率与误差校准。",
+    "advantages": "数值 token 化让语言模型训练目标用于时序；预训练可减少为每个新数据集单独训练的成本。",
+    "limitations": "量化会损失细节，零样本能力并非普遍保证；预训练数据重叠、领域偏移和概率校准需单独评估。",
+    "architecture": [
+      "尺度归一化",
+      "离散数值 token",
+      "预训练 T5",
+      "采样与反量化"
+    ],
+    "formula": "zₜ = Quantize(xₜ / scale)； p(z_future | z_past)",
+    "papers": [
+      {
+        "title": "Chronos: Learning the Language of Time Series",
+        "authors": "Abdul Fatir Ansari et al.",
+        "year": 2024,
+        "url": "https://arxiv.org/abs/2403.07815",
+        "kind": "原始论文",
+        "venue": "TMLR 2024",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "仅根据前 96 点缩放量化，并重复历史估计的主周期外推；MAE/RMSE 是该确定性基线对合成留出真值的误差，没有 Chronos 权重或概率采样。"
+  },
+  {
+    "id": "timesfm",
+    "name": "TimesFM",
+    "family": "foundation",
+    "tasks": [
+      "forecasting"
+    ],
+    "year": 2024,
+    "tagline": "用预训练片段解码器延伸时间序列",
+    "principle": "原始 TimesFM 将连续历史切成不重叠片段，用残差映射形成 token，再以因果 Transformer 解码器预测未来片段。通过大规模跨领域预训练与不同上下文长度的训练，使单个模型适应多种预测窗口和时间粒度。",
+    "applications": "跨领域零样本点预测；适合作为预训练基线与本地训练模型、简单统计方法一起评估。",
+    "advantages": "片段化缩短 token 序列，跨数据预训练减少每项任务的建模成本；能适配不同历史长度。",
+    "limitations": "依赖预训练覆盖范围，领域迁移未必成功；时间频率、缺失处理和版本支持必须核对具体模型。",
+    "architecture": [
+      "历史分块",
+      "残差片段嵌入",
+      "因果 Transformer",
+      "输出片段与滚动预测"
+    ],
+    "formula": "ŷₜ₊₁:ₜ₊H = Decoder(Patch(x₁:ₜ))",
+    "papers": [
+      {
+        "title": "A decoder-only foundation model for time-series forecasting",
+        "authors": "Abhimanyu Das, Weihao Kong, Rajat Sen, Yichen Zhou",
+        "year": 2024,
+        "url": "https://arxiv.org/abs/2310.10688",
+        "kind": "原始论文",
+        "venue": "ICML 2024；预印本 2023",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "用历史末尾四个 Patch 的均值趋势与最后一块的局部形状外推；没有预训练解码器，留出段误差仅评价该手工基线。"
+  },
+  {
+    "id": "moment",
+    "name": "MOMENT",
+    "family": "foundation",
+    "tasks": [
+      "classification",
+      "forecasting",
+      "anomaly",
+      "reconstruction",
+      "representation"
+    ],
+    "year": 2024,
+    "tagline": "以掩码预训练支撑多种时序任务",
+    "principle": "在 Time-series Pile 的多源数据上，以片段级掩码重建训练 Transformer 编码器，学习可复用的时序表示。随后通过适当的任务头、线性探测或微调支持预测、分类、插补及异常检测；不同任务的适配方式并不相同。",
+    "applications": "需要共享表示的多任务时序分析、少标签分类与缺失值恢复；应按任务选择冻结、线性探测或微调。",
+    "advantages": "统一预训练骨干覆盖多种任务，并提供开放模型与评测资源，便于研究表示迁移。",
+    "limitations": "基础模型不是开箱即用的通用最优方案；数据尺度、窗口长度、训练重叠和任务头影响结果。",
+    "architecture": [
+      "归一化与片段掩码",
+      "Transformer Encoder",
+      "共享表示",
+      "任务专用头"
+    ],
+    "formula": "预训练：L_mask = MSE(X_mask, X̂_mask)；下游：Head_task(Z)",
+    "papers": [
+      {
+        "title": "MOMENT: A Family of Open Time-series Foundation Models",
+        "authors": "Mononito Goswami, Konrad Szafer, Arjun Choudhry, Yifu Cai, Shuo Li, Artur Dubrawski",
+        "year": 2024,
+        "url": "https://proceedings.mlr.press/v235/goswami24a.html",
+        "kind": "原始论文",
+        "venue": "ICML 2024",
+        "verified": "2026-12-08"
+      }
+    ],
+    "demoNote": "按 Patch 遮蔽信号，仅根据两侧可见点做线性插值；未生成学习到的共享表示，也未加载 MOMENT 权重，误差仅评价插值。"
+  }
+]

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a33"><meta name="description" content="Even 时序信号处理学习平台：探索深度学习模型谱系，用本地交互实验理解模型机制，追溯原始论文。">
+  <title>Signal Atlas · 时序信号处理 | Even</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转至主要内容</a>
+<header class="header"><div class="header-inner">
+  <a class="brand" href="#home" aria-label="Even Signal Atlas 首页"><span class="brand-mark" aria-hidden="true">∿</span><strong>Even<span class="brand-divider">/</span><span class="brand-sub">Signal Atlas</span></strong></a>
+  <nav aria-label="主导航"><a href="#catalog">模型图谱</a><a href="#laboratory">交互实验</a><a href="#reading">文献库</a><a href="#paths">学习路径</a></nav>
+  <span class="header-label">个人学术实验室 <span>中文 / EN</span></span>
+</div></header>
+<main id="main">
+<section id="home" class="hero wrap" aria-labelledby="hero-title">
+ <div class="hero-copy"><div class="eyebrow"><span class="short-line"></span> TIME SERIES · 时序信号处理</div>
+ <h1 id="hero-title">从一段信号，<br>理解一个模型<span class="accent">。</span></h1>
+ <p class="hero-description">连接数学直觉、模型结构与原始论文。<br>在可交互的实验中，探索时序深度学习。</p>
+ <div class="hero-actions"><a class="button primary" href="#catalog">探索模型图谱</a><a class="button secondary" href="#laboratory">开始一个实验 <span aria-hidden="true">▷</span></a></div>
+ <div class="hero-stats"><div><strong id="model-total">34</strong><span>模型与核心机制</span></div><div><strong>9</strong><span>模型家族</span></div><div><strong>5</strong><span>学习任务</span></div></div>
+ </div>
+ <div class="hero-visual"><div class="scope-top"><span><i></i> SIGNAL OBSERVATORY</span><span>128 SAMPLES</span></div><div class="scope-caption"><span>让隐藏的模式变得可见</span><small>Signal → Representation → Understanding</small></div><svg id="hero-wave" viewBox="0 0 600 240" role="img" aria-label="含噪信号及周期模式的示意波形"></svg><div class="scope-bottom"><span><b class="legend-line teal"></b>输入信号</span><span><b class="legend-line orange"></b>周期模式</span><span>t / sample</span></div><div class="scope-tiles"><span>局部模式 <b>Convolution</b></span><span>长程依赖 <b>Attention</b></span><span>动态记忆 <b>State Space</b></span></div></div>
+</section>
+<div class="intro-strip"><div class="wrap"><strong>原理可见 · 实验可调 · 论文可溯</strong><p>覆盖主要模型谱系，持续扩展。所有实验在你的浏览器中计算。</p><a href="#scope">了解实验范围</a></div></div>
+<section id="catalog" class="wrap section" aria-labelledby="catalog-title">
+ <div class="section-heading"><div><div class="eyebrow">MODEL ATLAS</div><h2 id="catalog-title">找到你的研究起点</h2><p>从任务出发，或沿着模型家族探索。</p></div><span class="section-note">从经典基线到时序基础模型</span></div>
+ <div class="task-tabs" id="task-tabs" role="group" aria-label="按任务筛选"></div>
+ <div class="catalog-layout"><aside class="family-panel"><h3>模型家族 <span>FAMILIES</span></h3><div id="families" role="group" aria-label="按模型家族筛选"></div><div class="sidebar-note"><span>学习提示</span><p>先看输入如何变成特征，再比较模型如何处理时间依赖。</p></div></aside>
+ <div class="catalog-main"><div class="search-row"><label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索模型、机制或应用场景…" aria-label="搜索模型"><kbd>Ctrl K</kbd></label><label class="sort-label"><span class="sr-only">模型排序</span><select id="sort"><option value="default">推荐顺序</option><option value="year-desc">年份从新到旧</option><option value="year-asc">年份从旧到新</option><option value="name">名称 A–Z</option></select></label></div><div class="results-row"><p id="result-count" role="status" aria-live="polite"></p><button id="clear-filters" class="text-button">重置筛选</button></div><div id="cards" class="model-grid"></div><button id="load-more" class="button load-more">查看更多模型</button></div></div>
+</section>
+<section id="laboratory" class="lab-section" aria-labelledby="lab-title"><div class="wrap">
+ <div class="section-heading"><div><div class="eyebrow">INTERACTIVE LAB</div><h2 id="lab-title">把原理放进实验里</h2><p>改变参数，观察信号与内部表示如何响应。</p></div><label class="model-select-label">当前模型<select id="lab-model" aria-label="选择实验模型"></select></label></div>
+ <div class="lab-shell"><div class="lab-model-header"><div><div id="lab-family" class="eyebrow"></div><h3 id="lab-name"></h3><p id="lab-tagline"></p></div><span class="badge local-badge">浏览器本地计算</span></div>
+ <div class="lab-tabs" role="tablist" aria-label="模型内容"><button id="tab-experiment" role="tab" aria-selected="true" aria-controls="panel-experiment" data-tab="experiment">原理实验</button><button id="tab-theory" role="tab" aria-selected="false" tabindex="-1" aria-controls="panel-theory" data-tab="theory">结构与原理</button><button id="tab-papers" role="tab" aria-selected="false" tabindex="-1" aria-controls="panel-papers" data-tab="papers">论文与复现</button></div>
+ <div id="panel-experiment" role="tabpanel" aria-labelledby="tab-experiment"><div class="demo-notice"><strong>教学实验</strong><span id="demo-note">运行简化算子以理解机制；不代表完整模型的训练或性能。</span></div><div class="experiment-grid"><form id="controls" class="controls"><h4>实验设置</h4><label>输入信号<select id="signal"><option value="periodic">多周期叠加 · Periodic</option><option value="chirp">变频信号 · Chirp</option><option value="pulse">脉冲信号 · Pulse</option></select></label><label class="range-label" for="noise">噪声强度 <output id="noise-value" for="noise">0.15</output></label><input id="noise" type="range" min="0" max="0.8" value="0.15" step="0.05"><div id="model-controls"></div><div class="seed-control"><label for="seed">随机种子</label><input id="seed" type="number" min="1" max="999999" value="42"></div><button class="button primary" type="submit">重新计算</button><button id="reset-demo" class="text-button" type="button">恢复默认参数</button><p class="control-hint">参数调整即时生效。相同种子可复现实验。</p></form><div class="experiment-output"><div class="plot-heading"><h4 id="plot-title">输入与输出</h4><span>幅值 / a.u.</span></div><div id="chart" class="signal-chart"></div><div id="chart-legend" class="chart-legend"></div><div id="metrics" class="metrics" aria-live="polite"></div><div id="matrix-section" hidden><div class="plot-heading"><h4 id="matrix-title"></h4><span>颜色越深，值越大</span></div><div id="matrix" class="matrix"></div></div><p id="explanation" class="explanation"></p><div class="export-row"><button id="download" class="text-button">下载实验数据 CSV</button><button id="copy-link" class="text-button">复制实验链接</button><span id="export-status" role="status"></span></div></div></div></div>
+ <div id="panel-theory" role="tabpanel" aria-labelledby="tab-theory" hidden><div id="theory" class="theory-content"></div></div>
+ <div id="panel-papers" role="tabpanel" aria-labelledby="tab-papers" hidden><div id="model-papers" class="paper-content"></div></div>
+ </div>
+</div></section>
+<section id="paths" class="wrap section" aria-labelledby="paths-title"><div class="section-heading"><div><div class="eyebrow">LEARNING PATHS</div><h2 id="paths-title">沿着问题，建立知识地图</h2><p>三条路径，从理解机制到阅读论文。</p></div></div><div class="path-grid"><article class="path-card"><span class="path-icon">∿</span><span class="eyebrow">基础入门</span><h3>识别信号里的局部模式</h3><p>从卷积感受野出发，理解时序分类与多尺度特征。</p><div class="path-chain">1D-CNN · ResNet · InceptionTime</div><button class="text-button" data-path="classification" data-model="cnn">探索分类路径</button></article><article class="path-card"><span class="path-icon">⌁</span><span class="eyebrow">预测进阶</span><h3>从过去推演未来</h3><p>比较递归、注意力和状态空间如何组织历史信息。</p><div class="path-chain">LSTM · PatchTST · Mamba</div><button class="text-button" data-path="forecasting" data-model="lstm">探索预测路径</button></article><article class="path-card"><span class="path-icon">▧</span><span class="eyebrow">表征与迁移</span><h3>让未标注数据参与学习</h3><p>从对比与掩码目标，走向可迁移的时序表示。</p><div class="path-chain">TS2Vec · TST · MOMENT</div><button class="text-button" data-path="representation" data-model="ts2vec">探索表征路径</button></article></div></section>
+<section id="reading" class="reading-section"><div class="wrap section"><div class="section-heading"><div><div class="eyebrow">PAPER LIBRARY</div><h2>回到研究的源头</h2><p>优先收录原始研究；基线应用论文与架构源论文分别标注。</p></div><label class="search-box paper-search"><span aria-hidden="true">⌕</span><input id="paper-search" type="search" aria-label="搜索论文" placeholder="搜索论文、作者或模型…"></label></div><p id="paper-count" class="muted" role="status"></p><div id="paper-list"></div><button id="more-papers" class="button load-more">展开更多文献</button></div></section>
+<section id="scope" class="wrap scope-section"><h2>关于这座信号实验室</h2><div><p>这里整理时序深度学习的主要模型谱系，涵盖分类、预测、异常检测、去噪与重建、表征学习。它是一份可探索的学习地图，并非所有模型的穷尽清单。</p><p>图中的数值来自合成数据与明确标注的简化计算。演示不加载预训练权重，不替代原论文的完整网络，不提供真实数据集上的性能排名。结构图描述模型主干；可调参数用于理解当前演示中的核心机制。</p><p>文献核验日期：2026-12-08。每条引用保留可追溯来源；模型年份按收录论文说明。实验不上传输入数据。</p></div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">∿</span><strong>Even / Signal Atlas</strong></a><span>在时间中寻找结构，在实验中理解模型。</span><a href="#home">返回顶部</a></div></footer>
+<noscript><p class="error">请启用 JavaScript 以加载模型目录和本地交互实验。</p></noscript>
+<div id="fatal-error" class="error" role="alert" hidden></div>
+</body></html>
