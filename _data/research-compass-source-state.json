@@ -1,91 +1,91 @@
 {
   "sources": {
     "https://www.oulu.fi/en/research-groups/biophotonics": {
-      "contentHash": "0163dfdbb49a28b8c15ea506573f1310a6a2baaec7a008537bf947759c895f3b",
+      "contentHash": "4f7ccbc4a4e7d81270b6efc22785c9ff62fe11b42125fb8de2ee3e31dc6648d3",
       "semanticHash": "5d9713889c27a5b3a0d148f9d765d5ccf25cd7632f7ac65b0b52e96c51417260",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"1797163099\"",
-      "lastModified": "Sun, 13 Dec 2026 11:58:19 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797252476\"",
+      "lastModified": "Mon, 14 Dec 2026 12:47:56 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.oulu.fi/en/research-groups/myllyla-group": {
-      "contentHash": "4712ce8824241a7c8239243cca190f5e00d0dc5035c134106d70a011768b5e0f",
+      "contentHash": "f30ec14fea450acbdabc691b3d07142ea603a9f9440fdc360d4b07fe364c80b7",
       "semanticHash": "d2e3cc10dd079f0c3998b6a008c8f450d40f4801a7b77c170d38c02ce4cd61a3",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"1797163102\"",
-      "lastModified": "Sun, 13 Dec 2026 11:58:22 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797252479\"",
+      "lastModified": "Mon, 14 Dec 2026 12:47:59 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://sites.uef.fi/inverse/research-areas/optical-imaging/": {
       "contentHash": "f720cc7c8ba94c08bb81cc82606fd6e96c107d0161d0abcfba8a6154b65c5407",
       "semanticHash": "3518f4412a6893399f3020626504ee25127e78e9453969681d74756b22226bd2",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.oulu.fi/en/researchers/andreas-hauptmann": {
-      "contentHash": "9701f928e609f89acadbce362a80c50c5de08f54251c5d852fd5a4a3826f73e8",
+      "contentHash": "9805cb5ec358033fb38bd66b1985ba5c8fb89692e045547bf07352bf0c24eb32",
       "semanticHash": "5b3e68ac4e477fb3af79428b461926d47340d7b901b5d43e3e9c32f64fca3ba9",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"1797163105\"",
-      "lastModified": "Sun, 13 Dec 2026 11:58:25 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797252482\"",
+      "lastModified": "Mon, 14 Dec 2026 12:48:02 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://research.tuni.fi/stb/contact/": {
-      "contentHash": "a95d4e80685442bae6950444b13cfd88fde33fb7fa74b62561119166c61a75cc",
+      "contentHash": "71614f8503164555f8e2c9a241f004b93a320b0898ea986c35d1160699f31fbb",
       "semanticHash": "7b15b000fbd60b2b0c9f914cdc75683d0e9968248ce82021b4c7fff7389bc687",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://research.utu.fi/converis/portal/detail/Person/790094?lang=en_US": {
-      "contentHash": "eb919836b2c4a0ec6f7b993145230858f62acc912f48dfe904f505a3ed595020",
-      "semanticHash": "9e7ef296134d12940acd6df12b1a12f90e345c9b95a32adc6e1bb8cff5a74162",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "contentHash": "741a93f74115ea62411f27554f17fb65e4ca9bb1274873d91c6c1f0335c1dcab",
+      "semanticHash": "57a3d164dcea5e02c2c5a8c65f0bd62f8fefcce6f6af4a65f22841d81bf3fc5a",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://users.aalto.fi/~ssarkka/": {
       "contentHash": "929390cbec41b991980c010fbe019d24c40d62a74383c63b3d75b2d1e9c8e891",
       "semanticHash": "86fabd38783af16133bb43039cb78bb932cbbb8adb9491039dec3e6b89bd9920",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"210f9-660e0ffccdf71\"",
       "lastModified": "Sun, 22 Nov 2026 17:42:20 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.aalto.fi/en/department-of-neuroscience-and-biomedical-engineering/medical-ultrasonics-laboratory-medusa": {
-      "contentHash": "a067e41aed43d729b6b3f298111a2a1bff341194798ad730e91543e6711a44a4",
+      "contentHash": "f6e1653e1f2ea717c25733886a46fd0f742b7dafd6f1f77f86dd6205caf6387d",
       "semanticHash": "79648e1ca5af9d76b24ade64315e5cc592908c26aec9b8ed95bedf2678732a7c",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"1797163102\"",
-      "lastModified": "Sun, 13 Dec 2026 11:58:22 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797252481\"",
+      "lastModified": "Mon, 14 Dec 2026 12:48:01 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://researchportal.helsinki.fi/en/persons/ari-salmi/": {
@@ -96,30 +96,30 @@
       "lastModified": "Thu, 19 Nov 2026 09:30:02 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
-      "consecutiveFailures": 5,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 6,
       "lastError": "Robots policy unavailable: HTTP 403"
     },
     "https://www.helsinki.fi/en/researchgroups/inverse-problems/research": {
       "contentHash": "2af98ff39ed7c2cd8f1ca0bbecaf1661658343417c93f113017042b485f833d3",
       "semanticHash": "cb95180c62e03cd2044ab731560b01e76f1c1e3f1534769def0028ffa573cc15",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"1797156742\"",
-      "lastModified": "Sun, 13 Dec 2026 10:12:22 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797252481\"",
+      "lastModified": "Mon, 14 Dec 2026 12:48:01 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://uefconnect.uef.fi/en/sleep-technology-and-analytics-research-star-group/": {
-      "contentHash": "ee9ebf37386d26364bafb52e1e0604b1f17322827e949f22fcbf8200003f7a62",
+      "contentHash": "98df9bf5d3f5efb15aa46b84e261f378c7747898bcd30bb0157f4b22fd7bd249",
       "semanticHash": "4fc99f7f252836de3d4eb974fadce7c2bcbc7bc8cce3366a19d3e62e7ef213fb",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://portal.research.lu.se/en/publications/analysis-of-the-vascular-sounds-of-the-arteriovenous-fistula/": {
@@ -130,129 +130,129 @@
       "lastModified": "Mon, 07 Dec 2026 00:00:00 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
-      "consecutiveFailures": 5,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 6,
       "lastError": "Robots policy unavailable: HTTP 403"
     },
     "https://ki.se/en/people/david-marlevi": {
-      "contentHash": "14e83c7f06002176d76a63b82a9a894e45f7379e94513c746c4255a5a44d678d",
+      "contentHash": "1fd92a7167b6e84af3f3450caabd030c467b3b815e5cc7122216cc7754b73c1a",
       "semanticHash": "56564bb9b190c719b3396ebf54af104d305455bb3150ef94cb8cf2523f889ea2",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "\"1797163105\"",
-      "lastModified": "Sun, 13 Dec 2026 11:58:25 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"1797252483\"",
+      "lastModified": "Mon, 14 Dec 2026 12:48:03 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.kth.se/profile/matil/?l=en": {
-      "contentHash": "7e2df649c56807aa1e561646bf5b0162b8b6702fb634e9783c28d302ccbb28a5",
+      "contentHash": "d00c0e16fc56caace499112d4152c3ef800439ef2e0070ba7d7edea68986e8bd",
       "semanticHash": "e9c4014556738d0d362908e861e2f205981e5ac01fa66a16ad2ede69ed5e6681",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"a53f-mt3RaJF6Xot4WvIq1/Y3SvaZ/w0\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"a53f-tRUKRUwZvzRBGiBa5KhkLKO/iqg\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://app.kth.se/profile/seraina": {
-      "contentHash": "fe454a73a78938b19ab7de9b0fbf6e139d8e3a5f6afe2658038cf171fa310294",
+      "contentHash": "0eba028e25f5d7c5a1f8fbce482e0e5ed4fe6a813ee4aa4450315aad2fa26199",
       "semanticHash": "21e311ecf1912b1048212617a97464045ff52b4a03ccb97e3aac0b7fabba3c6a",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"d959-YMPNlS4tKXTqRFTCaxG8a4OUdJ8\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"d959-dmX285xWcA/yKVNG/IUQQAcadmI\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://liu.se/medarbetare/tomst50": {
-      "contentHash": "1e9ef9c4ba0cfae0868912cfbc5004852f233586a320fceda2b825724ea2bf7d",
+      "contentHash": "adbc7b51e27fab436f2e19385d99936ede8aeed4acb18b8590f1ac2d70173def",
       "semanticHash": "4384eb95ef3449897de3c5b28f2c4cdee1aeaa121a37f62accdf3366473cbdf5",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://liu.se/en/research/heart4flow": {
-      "contentHash": "b04403e7e98b3a9d84e4a9f4a1048b4d6ba80dec0dd196a9bef85498acf4a0c6",
+      "contentHash": "f08a55763cd6c87250cc751db0419b38f93f89bc50edb084084b7285b00073a6",
       "semanticHash": "397d828c324c135df9b7f3891c0aa01b10c6c12305f8779d8e324dd8bb302e2e",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://ki.se/en/fyfa/research/division-for-anesthesiology-and-intensive-care": {
-      "contentHash": "ccd118a2a05a81eb003a40c1ca4346f821f17ef02037068696d0bd7fc43add3e",
+      "contentHash": "4ae1ea70b2056e7d29dad6e97043d35eeee8b58439341d5108c374ccd74a4248",
       "semanticHash": "e4bbb6e95e09ec2ca31b84048eb95509918b3e46ca3ec8b042ab10de9752059d",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "\"1797161601\"",
-      "lastModified": "Sun, 13 Dec 2026 11:33:21 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"1797247058\"",
+      "lastModified": "Mon, 14 Dec 2026 11:17:38 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.kth.se/profile/ozan?l=en": {
-      "contentHash": "b73fc9455f86f3e534a32c6cf391468b47f4a69b78063e84fecf4e7fd45b9725",
+      "contentHash": "9fba63ca86b0611b1b98496418de7a681c7b32d62cab28c746306c2daa1d23a2",
       "semanticHash": "baa7a98b467e6c9aa1e175bd3366c97e135f664932631e4dc489c53639ec1b21",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"a017-JhCPwSwgxqD4qeRFNHCff+SsrPM\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"a017-nVoo+wh+wZUAhH7Cgluap8CmBUE\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.simula.no/people/kvs": {
       "contentHash": "6f54d354e73c4b5295f00d7fd114244aa74e8bead7a75149063c67f484fa1b48",
       "semanticHash": "68fe66335d881f7c4b84dc58cb2a6a727019f857e98889be6ecbca87d40f179f",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"jztmjufl6k3nxy\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.ntnu.edu/isb/ultrasound": {
-      "contentHash": "74536651de69bdd6033159fdcc84e7ebb6df8955b3cfa559910065f94b8ea6b7",
+      "contentHash": "9c6dfe2e5e096dfd6cd54ef33b457122e05625482d6037010fc1e362e1297e2a",
       "semanticHash": "aa0b978e21cf910c6e98ac4243b6e384b8eaf68f9a7f6ba63544ba1b90d5e595",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.ntnu.edu/employees/lisel": {
-      "contentHash": "9b489c966a8dce1c34be6510779b20beae9701b9e7e92b34c076636f461f20be",
+      "contentHash": "791427542ca0aa1b1277aeeadbede8854f9f005495499fa5cbc738f803b415e0",
       "semanticHash": "481eb87ceeb5865553da054bde8d2069e69b362e10fe9161308ffbf82f59a01d",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.visual-intelligence.no/people/andreas-austeng": {
       "contentHash": "d201a078236cd7ce25a9200cb7fa73b0c07d617f72b8a99b63549d30a69cc51e",
       "semanticHash": "13afef5600d22b76d1796fddb4af4cf850c821744bf4668af21f482c0e66db9a",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "Sat, 12 Dec 2026 13:54:23 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://vbn.aau.dk/da/persons/sschmidt/": {
@@ -263,68 +263,68 @@
       "lastModified": "Mon, 07 Dec 2026 22:46:55 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
-      "consecutiveFailures": 5,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 6,
       "lastError": "Robots policy unavailable: HTTP 403"
     },
     "https://www.healthtech.dtu.dk/Research/Research-Sections/Section-UltraSound-and-Biomechanics-USB": {
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "Robots policy unavailable: HTTP 406",
-      "consecutiveFailures": 64
+      "consecutiveFailures": 65
     },
     "https://www.healthtech.dtu.dk/research/research-sections/section-optical-sensing-and-imaging-systems-oasis/group-biophotonic-imaging": {
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "Robots policy unavailable: HTTP 406",
-      "consecutiveFailures": 64
+      "consecutiveFailures": 65
     },
     "https://mpe.au.dk/en/about-the-department/sections/fluids-and-energy/research-groups/cardiovascular-engineering-and-bio-fluids-applications": {
       "contentHash": "ef1ce186e02b4fe27e5b0fb23f08c638d99399bc91172018266c689500923ef6",
       "semanticHash": "edd862e7030664ce93c8f724ed1ddad4426a57918092f4f23238b246cebb9a1a",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://svefnsetrid.ru.is/en/": {
-      "contentHash": "6215b7ccd554dabb452006383a4fcad479fa7c3d2ca30bb202988baae7c8b6bb",
+      "contentHash": "90ff67796c5441d33ad79df052fa2616f904f824c9e1cfc6096a44825c98738c",
       "semanticHash": "bf6fbe2f78c410d00930cb7cac9862f301b0dfa890e6393712443695f29ca153",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.aalto.fi/en/aalto-university-science-institute-asci": {
-      "contentHash": "422bec72ef8ce5715197eef2fbb015aa6328f42ddcbdf165e0dc2c1fddc287a7",
+      "contentHash": "0b8ae093b136d7fd9d0d22b4112ecf0d10e08c4f063aed1c7961eeebc3787b64",
       "semanticHash": "b95085cadf66c4972e0deb8daceefac3a21f63b7ded7d51cc4d6f7fe38e0e2e7",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"1797162416\"",
-      "lastModified": "Sun, 13 Dec 2026 11:46:56 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797252456\"",
+      "lastModified": "Mon, 14 Dec 2026 12:47:36 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.simonsfoundation.org/flatiron/careers/?tab=job-openings": {
-      "contentHash": "56b46cc8297297c0ee29084d0e3ffec44a6a6e1d2bf8bd790588e8dfb5d788f8",
+      "contentHash": "8ef7457ce7e930ad529f4fd67b40f565b89ecd73a59094eb626a96ea786e59bc",
       "semanticHash": "4ce5d3b81fcbed1748f7fa6f070b6a7ad597406015e39cefafb6a121b2eb10f0",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://apply.interfolio.com/193799": {
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "Robots policy unavailable: HTTP 403",
-      "consecutiveFailures": 64
+      "consecutiveFailures": 65
     },
     "https://usc.wd5.myworkdayjobs.com/en-US/ExternalUSCCareers/job/Postdoctoral-Scholar---Research-Associate_REQ20178764": {
       "contentHash": "594278a2ee1978ccc6e27edf6b0d24b92154077acc0b4730cfe08eed6f1831fc",
@@ -334,8 +334,8 @@
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
-      "consecutiveFailures": 11,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 12,
       "lastError": "Robots policy unavailable: HTTP 429"
     },
     "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-speech-and-language-technology": {
@@ -346,79 +346,79 @@
       "lastModified": "Sat, 31 Oct 2026 00:22:36 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
-      "consecutiveFailures": 42,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 43,
       "lastError": "HTTP 403"
     },
     "https://www.simula.no/careers/job-openings/postdoctoral-fellowship-available-in-scientific-computing-at-simula-research-laboratory": {
       "contentHash": "a7719c62931dd06caa9195e6011ad3008de1b33aef695e9840b6165c6c0170ec",
       "semanticHash": "4d5cff23cd81c39476f4fe0bede8d5c9ab84c3e50700eac9b430a4071fe2443f",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"9ndzpa290g3c3r\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://euraxess.ec.europa.eu/jobs/search": {
-      "contentHash": "d21b97b230b1fb861bc24f71b05ae5452749f832fdcd0d51940f5fc89c166e09",
-      "semanticHash": "fd94d7d984d0ffe4e43b7909d92e8ec86e1b7cab2c1e29750a5ff81becd37fc5",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"1797142664-gzip\"",
-      "lastModified": "Sun, 13 Dec 2026 06:17:44 GMT",
+      "contentHash": "f40d78e22620dc0989535520d645394c4fecc7604d408fd98f3eb7daf1e9d738",
+      "semanticHash": "c1f1e0cbbafa203a4ecd60519868a11c94a6aaffb8ddc066b734ef957965067d",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797252453-gzip\"",
+      "lastModified": "Mon, 14 Dec 2026 12:47:33 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.oulu.fi/en/university/careers": {
-      "contentHash": "1889b861171eb7e14dbeba097e954a863d763ffbc0fe73814df7fe5a8b03ffa2",
+      "contentHash": "fe23575a9fef8bd98ef2a528e962e8d221fd073407eb6148128c908d5ff02a45",
       "semanticHash": "66907c68f093246f112164efc77d86980000e0aa6953a77b82444c769230c315",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"1797163112\"",
-      "lastModified": "Sun, 13 Dec 2026 11:58:32 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797252491\"",
+      "lastModified": "Mon, 14 Dec 2026 12:48:11 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://ki.se/en/about-ki/jobs-at-ki/available-positions-at-ki": {
-      "contentHash": "ea6bd0e6eb6e07e0b53606b7660899ae8c8d20446ebf590bb7cced99a9e9a827",
-      "semanticHash": "de70daf3b2c8ad1fa9cd6d6a435354126da997cda325662e92fca9c9e8a0fc94",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "\"1797161468\"",
-      "lastModified": "Sun, 13 Dec 2026 11:31:08 GMT",
+      "contentHash": "eeb162f67f80c66e9e851143af59c1474128fa443d09613c20173295be9ac87c",
+      "semanticHash": "db815c02775f92d8ec3ae3a7ba4e20283e84eb4de7ac74902aa0f03eccb96c40",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"1797252491\"",
+      "lastModified": "Mon, 14 Dec 2026 12:48:11 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.kth.se/lediga-jobb?l=en": {
-      "contentHash": "f1dba73b4b56facde9e2453725cb1897ae49c2d63bd76ddcd2e7263f243abdfd",
-      "semanticHash": "2b6bb3c71e8d50ff869adc45c301010df5136eebd5b915df682e11cd42713c7d",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"350d3-MTMsIiPF/pm/twDQGtvxr7YWVF4\"",
+      "contentHash": "76cab01333fc23cc925968fd8123058f5e4b7e414408c6a418a4395291f9d115",
+      "semanticHash": "04a1109914adb99e956b490b0547a8fbabb98b0843af9f6f99f73e176a9d2fc8",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"36d94-mprkgrv5fdIYGuGY33hbyfHhsso\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.dtu.dk/english/about/job-and-career/guests-and-visiting-researchers": {
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "Robots policy unavailable: HTTP 406",
-      "consecutiveFailures": 64
+      "consecutiveFailures": 65
     },
     "https://www.tuni.fi/en/tau/work-with-us/open-positions": {
-      "contentHash": "0fcaaad0ee1d9b5ef225af4b7b85d30de1839cbbdc1f0ee7aada3f3dd6a51f93",
-      "semanticHash": "4359cc7fb885a13aea1b32c9eba3f6452217fcd1836b8910e01335d410d7c73c",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "\"84hqfc1r5r44ca\"",
+      "contentHash": "0c6ddba1588feb2100fe0c29d344f4eca0a46e71bb675838ab08668075b0587d",
+      "semanticHash": "8ea67fe9d44b2f6832998acc12d87482e444bf930d12975aec76a02eeecc9dcb",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"nh1en58rqx43oo\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.ntnu.edu/vacancies": {
@@ -429,177 +429,177 @@
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
-      "consecutiveFailures": 11,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 12,
       "lastError": "Source domain is not approved"
     },
     "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027": {
-      "contentHash": "f243f4bc5111cbaba0f587286fbd2c72bbd0b60ce7c43ce2af1460a2b4f727da",
+      "contentHash": "3e8c48fcf1bfd220a15ca94fbdc2d7ea3672cbd319a2d981a9344d1534b44d46",
       "semanticHash": "7290e469290737f13ecb50e8166849d98b949fab7b41e6b314c7ae0673ff9111",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"1797119986-gzip\"",
-      "lastModified": "Sat, 12 Dec 2026 23:59:46 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797251984-gzip\"",
+      "lastModified": "Mon, 14 Dec 2026 12:39:44 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship": {
       "contentHash": "41d20f4c2a5aae4785c515e5cb025889f380b704c9d3412abb4222c2cfc2769d",
       "semanticHash": "b17194b9970572767498d014fd9396615243e9a53e139c41a780c533061b96a3",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html": {
       "contentHash": "b79c635dba011671f6f3e6b3d2201e599798da52100b5be3dd958c0bced28cc6",
       "semanticHash": "e4c3b3c27cb7ac6f9c7f199741af6591c21a2cfe273e57a572f59d33a50e30ab",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://royalsociety.org/grants/newton-international/": {
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "Robots policy unavailable: HTTP 406",
-      "consecutiveFailures": 64
+      "consecutiveFailures": 65
     },
     "https://grantsoffice.ethz.ch/funding-opportunities/internal/eth-fellowships.html": {
       "contentHash": "f9ce0b98e24d153dc4197771d99562d38d97ec8672636ff6f5db8c8c2238c64e",
       "semanticHash": "2e05e20eafd0d3e38b3f92584e63192ab8f6a6eedcc9ee3b2bd0f2989c4f04bd",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://brancoweissfellowship.org/who-should-apply/timelines/": {
-      "contentHash": "e3f3adf1daeddfa49b8d06ec795e15adbd34ddc222f62f132021871d907c34cb",
+      "contentHash": "6865b9e519a30c1717985383b41e928a7afb1b6ae49151e4333455bd39de9f24",
       "semanticHash": "1f96c6ffe5ddae3d90c24020dce6eb66f88d12b82cccffed7abcbe49425380cc",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
-      "lastModified": "Sun, 13 Dec 2026 07:09:39 GMT",
+      "lastModified": "Mon, 14 Dec 2026 07:18:55 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards": {
       "contentHash": "c111e1ae62a05e743acc8432c76830939b002583cf97d0a9c64f07b1f8b404c1",
       "semanticHash": "34662c3aef00ed616d3ed7559d84f0cac82ad5a022320d4d0321fadc0be60112",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"uoov68e5d5dfio\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://professional.heart.org/en/research-programs/aha-funding-opportunities/postdoctoral-fellowship": {
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "HTTP 403",
-      "consecutiveFailures": 64
+      "consecutiveFailures": 65
     },
     "https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships": {
       "contentHash": "4ce2f4d3ccf15213ac157fc8fee0e7d59c2fb9e3c11d58665bcb45697f51a617",
       "semanticHash": "2b59666cd605ee38b1003880ef9a3dad3b42e6023074bc316875f7dfaed0471e",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"1796985374\"",
       "lastModified": "Fri, 11 Dec 2026 10:36:14 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/": {
-      "contentHash": "5b9b99317a63735ffb8f7f97076b7c326cf476306b4988e0a8b547c44ba62a8c",
+      "contentHash": "cc3ae7fd1eebac0cf8c84b8f8e241d6af0cc81da713d2d84f93b846970e32689",
       "semanticHash": "c7faf8c1ac19183cc6b939caccaae1d1d2006cbd3442b6cbbdee9208e075108b",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://schmidtsciencefellows.org/selection/who-can-apply/": {
-      "contentHash": "59498bd8d0a9393a3ce6b4243d7cec1fd8b752f1c4ac3b288f958a2817168fcc",
-      "semanticHash": "174b8bd0e3340c1de71ccf3ef00f8445e9415c73b4a9c25958e66b5e562d0170",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "contentHash": "152ac984d2ed1b6af83d04aaa0c856f77336d46250cbe33d465aa06957e12f95",
+      "semanticHash": "e969b47b428700816948c3b71aa9a63d8b0e46c6bdb9339a49d62ca84fb1634f",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.forskningsradet.no/en/call-for-proposals/2025/researcher-project-international-mobility-fripro/": {
-      "contentHash": "5ecf570e81f9d75945b79bb34c8841ea50ba71cab1893021cf53cc0c2e4728bb",
-      "semanticHash": "b9778a94e08dd9ca13efff994dc0216a95519791725fe3b2ced100f2d54318d5",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "contentHash": "b2efd138a2ea8a0be27abcc1f5ffe225eb7fc6ec73b4a30fff93d4f536f099d5",
+      "semanticHash": "60ff4bbc18cbec497a09c35b6fecff36055506944aa72ff9f262f047630f943f",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://novonordiskfonden.dk/en/grant/postdoctoral-fellowships-at-uppsala-university-2026/": {
-      "contentHash": "f29330e987f4d6051b1ac136b0e42cccda0ae54f5291aa2de3907700b739dbed",
+      "contentHash": "dbfdcf9ac60595ed095cc73a02b319cc812016ea73e170ca9832c7d6b3ccff7f",
       "semanticHash": "8a3117cfd51212bfb23d7af94143c60a7c8075c1f3f96a5f09d25e2ee11dc4a8",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://carlsbergfondet.dk/ansoeger/internationaliseringsstipendier/": {
-      "contentHash": "0a526f562060a565b6b2d21783dd8c814ee6ceb17ccc72322bb8e51f72708191",
+      "contentHash": "4dcc7b24fe571e8866abd6ad5d2916080d35823ece489c38421e1f66e7c20b69",
       "semanticHash": "6f51cce95a3b680f9a4f15b4b8bc3f691186459bf990617bedafde638c5d3532",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.cost.eu/Annotated_Rules_for_COST_Actions_C": {
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "Unsupported response content type",
-      "consecutiveFailures": 64
+      "consecutiveFailures": 65
     },
     "https://fulbrightscholars.org/non-us-scholars/fulbright-visiting-scholar-program": {
-      "contentHash": "f6bed6f4e0ec1e174867b6ae69b0ef94ea6c3c7a8916b440c8ac67ef5928b79e",
+      "contentHash": "d39eca4c9861da5f1bd45b93b09c36b1bd4e3e56b4bb7b3ebc970a84fe3c36c2",
       "semanticHash": "5fb4b00e54969df0b9db7687fe1f054c88526b68d357434ff78d5cf89970903c",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://marie-sklodowska-curie-actions.ec.europa.eu/funding": {
-      "contentHash": "59d7e30388aafd2fd9d52679f02c583fb405a6d27f9d12ba7f83499d04234f01",
+      "contentHash": "ae4a41d16891a5ada34b775be21f178d089d1da5b43f13dbdf7ad75da74deeb8",
       "semanticHash": "e3d7533697ab315bf53bfb4c19aa899e7e4d49d28646102ec697a44e9dc2ce99",
-      "lastFetchedAt": "2026-12-13T11:58:18Z",
-      "etag": "W/\"1797094115-gzip\"",
-      "lastModified": "Sat, 12 Dec 2026 16:48:35 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797252217-gzip\"",
+      "lastModified": "Mon, 14 Dec 2026 12:43:37 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-13T11:58:18Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22arteriovenous+fistula%22+OR+TITLE_ABS%3A%22vascular+stenosis%22+OR+TITLE_ABS%3A%22hemodynamics%22+OR+TITLE_ABS%3A%22haemodynamics%22+OR+TITLE_ABS%3A%22cardiovascular+modelling%22+OR+TITLE_ABS%3A%22fluid+structure+interaction%22%29+AND+FIRST_PDATE%3A%5B2026-07-15+TO+2026-10-13%5D+sort_date%3Ay&format=json&resultType=core&pageSize=30": {
@@ -643,8 +643,9 @@
       "lastModified": "Thu, 10 Dec 2026 13:21:54 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
-      "consecutiveFailures": 0
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 1,
+      "lastError": "HTTP 429"
     },
     "https://euraxess.ec.europa.eu/jobs/472163": {
       "contentHash": "afc2e261217574b44fd27af98d5bfd54cdeb2b48c36d4823e6ea5827613de74f",
@@ -654,8 +655,8 @@
       "lastModified": "Mon, 09 Nov 2026 04:58:31 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
-      "consecutiveFailures": 9,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 10,
       "lastError": "HTTP 429"
     },
     "https://marie-sklodowska-curie-actions.ec.europa.eu/node/876": {
@@ -782,122 +783,122 @@
     "https://wellcome.org/research-funding/guidance/managing-grant/disability-related-support-for-grantholders": {
       "contentHash": "1838f7f25089c67e7917e58b289af88c15c20a95901e48ac444ebcca2f761025",
       "semanticHash": "1892e489a2d98fc6f02794d592ca664a487416bdd59aabfb748cd4d3941dd1f0",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"y9vaj5urgc3c7c\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/guidance/policies-grant-conditions/environmental-sustainability-funding-policy": {
       "contentHash": "2814cd4e5d31a08a1ec64b7a30c48b3425619203d8e608596aa4db03f0cb75ea",
       "semanticHash": "b258af0b299fa6db2aad0e253f1c97832a8e5bdd328ece980c4dce48085544f1",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"13p2vvgvm3e4iu8\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/guidance/ending-a-grant/open-access-guidance/open-access-funding": {
       "contentHash": "6a2fa3fe5b068ad48d3d131b21b4ce9eae3ef4dc65d7f4560bbedce60b7e27c6",
       "semanticHash": "8c85cb92875ede4d1e203dc5594327fee2d3422fbb8f670140568851531a35cf",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"gx0d1eyh8e3l7c\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/guidance/managing-grant/supplementary-grant-funding": {
       "contentHash": "4a07c86218366e8c6a3ee71ea7c83ea6396c03d0f815aac6c22d74c994a3203e",
       "semanticHash": "c69d672c0ab68a2d272e2a8bff4c0605daacf0ddaec1abd63fe712b732654958",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"styuwffe823k58\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/guidance/prepare-to-apply": {
       "contentHash": "dbec64af640b255b6712ee564fff07d445fa6357299ef92a92a537671b0de208",
       "semanticHash": "3d251354a7f53f16cc20a49d8f4d2ce7bf1568dc37dab3c4519797e72c061464",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"1746ysoerpv48me\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/guidance/prepare-to-apply/how-to-write-wellcome-grant-application": {
       "contentHash": "538c09d40fbea222baea8c5cf6da586f74d2a4007bf093385e42d44dd9f80bf7",
       "semanticHash": "3af4c947feb26d21b0de62ae2cb1f179f14feb0e3770ca853dd5805a62155c24",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"xx1v3vf54u3pl9\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.hfsp.org/funding/hfsp-funding/research-grants": {
       "contentHash": "16baf0a558810968cbfd62ed37c637cb8b7c2725dca5fb00bc5a60eeeb69bf2b",
       "semanticHash": "cebc9fe503a19aa8c6d3bbec44a079193cc9f4d02b52a0e8903557ba237a15f2",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
-      "etag": "\"1796771512\"",
-      "lastModified": "Tue, 08 Dec 2026 23:11:52 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"1796985365\"",
+      "lastModified": "Fri, 11 Dec 2026 10:36:05 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.hfsp.org/accelerator-grant": {
       "contentHash": "4c3c59ff4da49e04cc2c96076e831049503381e8e2e6ffbb2632785082313d71",
       "semanticHash": "f824f95e3f97a12f58a6db10fe3811e200a5d075af96ade9b67d8f97da93e148",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
-      "etag": "\"1796771513\"",
-      "lastModified": "Tue, 08 Dec 2026 23:11:53 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"1796986187\"",
+      "lastModified": "Fri, 11 Dec 2026 10:49:47 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.hfsp.org/node/5761": {
       "contentHash": "67d87c1dad17d10066af026ae6473cdbe47540e296dcb98c2a331d57eacba16d",
       "semanticHash": "4be08483862ce4074689b35cdfa9b53b36c46f477ad213a77bd1a2145aee5314",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
-      "etag": "\"1796779328\"",
-      "lastModified": "Wed, 09 Dec 2026 01:22:08 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"1796986198\"",
+      "lastModified": "Fri, 11 Dec 2026 10:49:58 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.hfsp.org/funding/useful-information/related-organizations": {
-      "contentHash": "1b59c55f57d57d7028c2fc6149ae0eb9690ba9204e82de64850f93e9fd382c5a",
+      "contentHash": "b9f95631ca15f5916fb227ab8f5f522a6f51359249bed3af5e2508f2096406ea",
       "semanticHash": "36e9da4bc7fa2c390637a35abdf31b6eec82bff585352ca9573d8cbd96f49841",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
-      "etag": "\"1796779329\"",
-      "lastModified": "Wed, 09 Dec 2026 01:22:09 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"1797246964\"",
+      "lastModified": "Mon, 14 Dec 2026 11:16:04 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.hfsp.org/hfsp-events/3-hfsp-postdoctoral-fellowships-application-guidance-webinars": {
-      "contentHash": "91f188009cfdd3e724c028f9bd54c9b6d520051f3098450608e0a28cc6abe090",
+      "contentHash": "37be5488451efb18b464e6cb5d8fb4efe78227c8bd8d3baa2b350b1a5bea63f3",
       "semanticHash": "4e15173cc3fce81b2b5bf5e66d07465dda47d1733e41722e5c421d01f8e0aa8a",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
-      "etag": "\"1796787357\"",
-      "lastModified": "Wed, 09 Dec 2026 03:35:57 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"1797249191\"",
+      "lastModified": "Mon, 14 Dec 2026 11:53:11 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.embo.org/the-embo-communities/embo-young-investigator-network/find-a-young-investigator-installation-grantee-or-global-investigator/": {
@@ -1320,122 +1321,122 @@
     "https://wellcome.org/grant-funding/guidance/prepare-to-apply/discretionary-awards": {
       "contentHash": "cae436688ef4764631cd445edc240fd2222a14aff2585a0f0c1c5b4fe9cdff56",
       "semanticHash": "cff0db15fe28f3868478da9d33a1edf4557128d6d4897901fb722c0df9366cd9",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"qlyxb6u08v7vvh\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/guidance/prepare-to-apply/wellcome-funding-applicants": {
       "contentHash": "4b1fcb941dd5462d6e3bd9c7f6bfe8a1c934560e8bdeb5d52b73c1683bc8457c",
       "semanticHash": "7730bfc555dc201157d42fef564aaaefb687a231a7931d5ff95b9962ee3ec68c",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"a5r5ff9uzj3aww\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/guidance/prepare-to-apply/how-discuss-research-environment-your-application": {
       "contentHash": "08b48c5cd4814ee833a5295c0d0394d4d0d1bf370050603d09bf315305e4bd08",
       "semanticHash": "1551b109847b3e9da08da74f8d1259238b0cc12be16109f1c3506d854eb75b37",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"q13hn87oqh3wys\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/guidance/prepare-to-apply/wellcome-funding-platform-guidance-research-offices": {
       "contentHash": "e8541712944aa1835ca4678b9ef5425a4b580600d8d1a16eb11ed9567939d15d",
       "semanticHash": "1c2906fc033b52e33d39eb1a0df54671c75fd4dc2867e17553d856983981bae0",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"13a0zm6t1uh35bs\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/guidance/prepare-to-apply/discovery-research-schemes-remit": {
       "contentHash": "3817f684649d3a8d2739cff00b8f0d223c4a9a255e957a9a2a0e7681124e3d89",
       "semanticHash": "24738df69b76a582c6ccf751e134bcd9b238ab469b22c16b40aa5f24a954d601",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"qx9devfqro3tvw\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/grant-funding/guidance": {
       "contentHash": "eea997763b9b9daa6098e6be21a22e7c10ac4005e41979c169c32ce4d1e97463",
       "semanticHash": "3556c0fc4cb340593b5edebc3c2b8ab877db1289f32123c19f5038eea9e48a30",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"vexyhpoitl2uj4\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/about-us/contact-us/funding-enquiry": {
       "contentHash": "a12dcd4e74372c9e7c280cffae9e635031df99a9501767406036cb363f129c40",
       "semanticHash": "9df1236fedf02b16ffa450f61049160f0c29dd36aaddedc80dfe6e179a38c557",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"rfml7w6isb2gdi\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/guidance/prepare-to-apply/apply-observe-Wellcome-funding-advisory-committee": {
       "contentHash": "513ccf2a6fe17404042c06d98c4bb943f46656bfa68b3cf50ccb4303ece8c26a",
       "semanticHash": "4cecb4af2837f12e7df1e472995051bf156c2a752e92384eb411091929468b1a",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"9jkvk90t4e3qbz\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/guidance/prepare-to-apply/scheme-application-deadlines": {
       "contentHash": "eff00c70e9eccc199cf20060dddc1adb0636ed47825f80172200b461d209e9df",
       "semanticHash": "bee30dfb452ee61261052a2d084652dc798965b5657d2d53e6c1d78d5529353a",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"5ehhy37ff32dc\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.forskningsradet.no/en/financing/what/doctoral-research-fellowships/": {
-      "contentHash": "2171b7499daeeba3e95ecd413fd6e6d994a051324f50f750b6f4a9de3d8282f6",
-      "semanticHash": "f5a6c066c2039ad83fa9ad4cb023a6d095d8a234bf00113ee7ea17c4403bc9d1",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "contentHash": "19de12c33383b75769fd153a3b2ae8ffb3a353e9bb09468ce86bd92ab1af456e",
+      "semanticHash": "8661e2be8f8614b3bb274d4217bbabb3585291d869449b794751701b84ec89c1",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.forskningsradet.no/en/financing/what/post-doctoral-research-fellowships/": {
-      "contentHash": "61912cb4e9a2f4ae20f4edae5ae60b2860cba029383be0c9bb04fae65e2bc90a",
-      "semanticHash": "eb6f0cc3f4b851761c3e7290ac33d71561592646ef951eda6ccb15e4405b40f0",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "contentHash": "0247556afd6e178a8767062ba1c4ad128fb99b160eb00251f83489a002450c1b",
+      "semanticHash": "69ceb7d9459ef791b7af6588926cb1774e2e514bb05618c5a3e57519638c957a",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.forskningsradet.no/en/financing/what/": {
@@ -1749,23 +1750,23 @@
     "https://wellcome.org/research-funding/guidance/policies-grant-conditions": {
       "contentHash": "7fdd75e2302ebbeded84ce192a4083f2ac271b242864198685859d4d6ed2643c",
       "semanticHash": "081d0ecbd7f5a76645c29be0a39d93ce4b6bd76343a3db252253802242540787",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"13z727j3s1a3s4y\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/about-us/contact-us/online-grant-enquiry": {
       "contentHash": "9731533fc4b76a85fabaef2c784cd525f0a8e2d10a200dedd50e8d47bdc47089",
       "semanticHash": "056ec06ac17cc07b16290bb5fa292b49d0c542514e5dc0e558c6adc106f7d932",
-      "lastFetchedAt": "2026-12-10T13:20:57Z",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "\"5g4e5ffgv82gx9\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.forskningsradet.no/en/call-for-proposals/2025/funding-research-stays-abroad/": {
@@ -1776,8 +1777,9 @@
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
-      "consecutiveFailures": 0
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 1,
+      "lastError": "Run time budget exceeded before source request"
     },
     "https://www.forskningsradet.no/en/financing/what/application-types/": {
       "contentHash": "21a80a4faf22127e2610789ce6bdb8077fd96797146fe0b2da656fdf4c4a7a0b",
@@ -1787,8 +1789,9 @@
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
-      "consecutiveFailures": 0
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 1,
+      "lastError": "Run time budget exceeded before source request"
     },
     "https://www.forskningsradet.no/en/financing/what/application-deadlines/": {
       "contentHash": "b0e5f301a40214c69ab2c49575429f6d3da7417f71414924d8a2ba6eae3d02e9",
@@ -1798,8 +1801,9 @@
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
-      "consecutiveFailures": 0
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 1,
+      "lastError": "Run time budget exceeded before source request"
     },
     "https://www.forskningsradet.no/en/financing/what/eui/": {
       "contentHash": "af7553fe6583ead86fe9ffa021fb91dfc54321b423b8a0fcfcc87bc6f3ae14ff",
@@ -2040,8 +2044,9 @@
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
-      "consecutiveFailures": 0
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 1,
+      "lastError": "Run time budget exceeded before source request"
     },
     "https://wellcome.org/grant-funding/people-and-projects/grants-awarded?f%5B0%5D=funding_scheme_grants_awarded%3A7936": {
       "contentHash": "ea10550b99d976bcebed84027bb7dc159cf46145746d1c24e0e8de750393e5cb",
@@ -2051,8 +2056,9 @@
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
-      "consecutiveFailures": 0
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 1,
+      "lastError": "Run time budget exceeded before source request"
     },
     "https://wellcome.org/grant-funding/schemes/research-career-development-fellowships": {
       "contentHash": "0cff0e4136cc9d77e4528ac390d120d0a54f6280b0750508f8533be779d10b4f",
@@ -2062,8 +2068,9 @@
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
-      "consecutiveFailures": 0
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 1,
+      "lastError": "Run time budget exceeded before source request"
     },
     "https://wellcome.org/funding/managing-grant/grant-enquiries": {
       "contentHash": "33bd1a167896fe03f6940af714b781404675f89289458c996565f4978bd7bbb5",
@@ -2440,30 +2447,30 @@
       "lastError": "Run time budget exceeded before source request"
     },
     "https://login-funding.wellcome.org/s/login/": {
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "HTML has too little readable content (possibly JavaScript-only)",
-      "consecutiveFailures": 16
+      "consecutiveFailures": 17
     },
     "https://wellcome.org/research-funding/guidance": {
-      "contentHash": "a63619ed62d6001f2ca5eac39ca51ead71daa6faa32249729a1f330692fd78e4",
+      "contentHash": "eea997763b9b9daa6098e6be21a22e7c10ac4005e41979c169c32ce4d1e97463",
       "semanticHash": "3556c0fc4cb340593b5edebc3c2b8ab877db1289f32123c19f5038eea9e48a30",
-      "lastFetchedAt": "2026-12-09T09:59:56Z",
-      "etag": "\"zvuni0ukhi2ujp\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"vexyhpoitl2uj4\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/funding-portfolio/funded-grants": {
-      "contentHash": "c88a5c64ac92ef82034796f844bbd92e495c86e63d5cc3c4c921b80cecc4c228",
+      "contentHash": "7143bd92cd5068997161aadba1a60174dd428a98494c3f8f68e51c805db60b75",
       "semanticHash": "0cea1cdf36d90af33905d69a2d9e75577a92d80d3bd56b2607e7f56875852737",
-      "lastFetchedAt": "2026-12-09T09:59:56Z",
-      "etag": "\"v7w5b4o849c8ni\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"7ametggvf3c8od\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/funding/scheme-finder": {
@@ -2474,32 +2481,31 @@
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 4,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 5,
       "lastError": "HTTP 404"
     },
     "https://wellcome.org/grant-funding/schemes/biomedical-vacation-scholarships": {
-      "contentHash": "ca1ad35d24c990b181ac2708f3aff4749472ecd5bfdf8588ac7651043093ced4",
+      "contentHash": "aea0a7356a7e6344b3d8c10bcfa63112a7c36488bc11a6831844565519d6d052",
       "semanticHash": "e155f9bd1b463f087a9729acfff5d99727b9f51aa6d0cd4d90f100f0f8006385",
-      "lastFetchedAt": "2026-12-09T09:59:56Z",
-      "etag": "\"2izs26nqpj38ej\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"wkrjkiax6j38ej\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/grant-funding/schemes/engagement-fellowships": {
-      "contentHash": "df51f63c75230f97a7c7b693deb57fb87a61e24c58de8ac245e58fa1e8662932",
+      "contentHash": "7b5de9591446e2ce421e6ddc543dc0dc5dd6739b5dccb9d9a632c10609585fa3",
       "semanticHash": "37bd2435a3304649eede2ec27b9cc23ad56fd96ccef81e1cab5077b01d11b590",
-      "lastFetchedAt": "2026-12-05T06:23:27Z",
-      "etag": "\"6efcrv63jw3a7h\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"63o0i4hji93a7h\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 1,
-      "lastError": "Run time budget exceeded before source request"
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 0
     },
     "https://wellcome.org/grant-funding/schemes/international-masters-fellowships": {
       "contentHash": "3ee246f130ef4046613d401832dd5f5bea3fb08a7804d0421de850e2b279c7e9",
@@ -2509,8 +2515,9 @@
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
-      "consecutiveFailures": 0
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 1,
+      "lastError": "Run time budget exceeded before source request"
     },
     "https://wellcome.org/grant-funding/schemes/clinical-phd-programmes": {
       "contentHash": "c4df3b4ff324f7d33a7ba5c1110e0121d7b78424c3d39de940c8c396b62f4a61",
@@ -2520,8 +2527,9 @@
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
-      "consecutiveFailures": 0
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 1,
+      "lastError": "Run time budget exceeded before source request"
     },
     "https://wellcome.org/grant-funding/schemes/small-grants-humanities-and-social-science": {
       "contentHash": "998fe63b7b74c856fb4c3def9b1201d11d177807640e7d77f7e303ee0aff1bbe",
@@ -2531,13 +2539,14 @@
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
-      "consecutiveFailures": 0
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 1,
+      "lastError": "Run time budget exceeded before source request"
     },
     "https://wtgrants.wellcome.org/Login.aspx?ReturnUrl=%2F": {
-      "lastAttemptAt": "2026-12-10T13:20:57Z",
-      "lastError": "<urlopen error timed out>",
-      "consecutiveFailures": 16
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "lastError": "Run time budget exceeded before source request",
+      "consecutiveFailures": 17
     },
     "https://wellcome.org/research-funding/guidance/managing-grant/sick-leave": {
       "contentHash": "755d86d243821a6c4bb0690361f7e93b0df2edefe1a377df657f3b987b8c5eec",
@@ -2807,25 +2816,25 @@
       "consecutiveFailures": 16
     },
     "https://www.forskningsradet.no/en/research-policy-strategy/open-science/research-data/": {
-      "contentHash": "1a50a053366170fe4cf9b794b0ac3a43446e824c101deaf13c3314c67839a111",
-      "semanticHash": "2451742dc9aec846a1dd5f496bfde6e9afce90475869fd27ff80f0d59592dbf5",
-      "lastFetchedAt": "2026-12-09T09:59:56Z",
+      "contentHash": "46215fdbc69da29246586fdc84f6e61ab37f705242656b6d6d10c3b4416855b6",
+      "semanticHash": "1d835dc616bf4d7d2cb348ac3ba3272865f071ccff13c7e970b7354462168771",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.forskningsradet.no/en/call-for-proposals/2025/mandatory-outline-centre-sustainable-area-nature/": {
-      "contentHash": "b816daee2564de760bea7c1658c963af53a089a7ad8ad3e122e99a29f10fd472",
-      "semanticHash": "31d67c46887f126010171c81bbb7a5e881cb967d422623faf40b924828fd88ed",
-      "lastFetchedAt": "2026-12-09T09:59:56Z",
+      "contentHash": "941e69457c86e90c4e3e2923f080374e99338a3f4e5909cf3a755fba344553b9",
+      "semanticHash": "93cc3487c27d4abb98bc0493e180f99325e24485bb891aae6f4d56488e371c5b",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22arteriovenous+fistula%22+OR+TITLE_ABS%3A%22vascular+stenosis%22+OR+TITLE_ABS%3A%22hemodynamics%22+OR+TITLE_ABS%3A%22haemodynamics%22+OR+TITLE_ABS%3A%22cardiovascular+modelling%22+OR+TITLE_ABS%3A%22fluid+structure+interaction%22%29+AND+FIRST_PDATE%3A%5B2026-07-18+TO+2026-10-16%5D+sort_date%3Ay&format=json&resultType=core&pageSize=30": {
@@ -2862,14 +2871,14 @@
       "consecutiveFailures": 0
     },
     "https://euraxess.ec.europa.eu/jobs/472811": {
-      "contentHash": "a96558eaf6c161e7b0093613f091ba180c8b5361dca80bce36b09b2e7b6de0fe",
+      "contentHash": "52b8f87c3be1cb7a14815ea536303d0a19b91272e0e6271de3e276d9a7039305",
       "semanticHash": "0e13bf0305dab516b1c42a577a068327b2ced8a746d543d07b7cb0dccdf842d6",
-      "lastFetchedAt": "2026-12-09T09:59:56Z",
-      "etag": "W/\"1796810423-gzip\"",
-      "lastModified": "Wed, 09 Dec 2026 10:00:23 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797252536-gzip\"",
+      "lastModified": "Mon, 14 Dec 2026 12:48:56 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://euraxess.ec.europa.eu/jobs/472809": {
@@ -2880,8 +2889,8 @@
       "lastModified": "Mon, 09 Nov 2026 04:58:06 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 7,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 8,
       "lastError": "HTTP 429"
     },
     "https://euraxess.ec.europa.eu/jobs/472799": {
@@ -2892,68 +2901,64 @@
       "lastModified": "Mon, 09 Nov 2026 04:58:07 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 7,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 8,
       "lastError": "HTTP 429"
     },
     "https://wellcome.org/grant-funding/public-engagement-fellowship-committee": {
-      "contentHash": "1f82eb1272e7c822aff0981a5bd41913f68d8e78e3e178cc235456b5f00efbb0",
+      "contentHash": "509144b3eb7e0fc5bd5e8a9b18e6db19a0a418ae46e28d6575be31483ec63385",
       "semanticHash": "840724a4eb80a6101139c25db4092c7685bdadd3b23c51b40e0296ecbab4e315",
-      "lastFetchedAt": "2026-12-09T09:59:56Z",
-      "etag": "\"1m2npr8b593orq\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"dn3df27fe93or5\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/grant-funding/people-and-projects/grants-awarded?f%5B0%5D=funding_scheme_grants_awarded%3A7948": {
-      "contentHash": "5ccbc64192e4cb0273f883329463291c4f310b1c5e64f2313a7473daa697d09d",
-      "semanticHash": "e4a8da96506a9a1a614cca30e9327e42bdc9c9c5927ec301074dbe80195686e7",
-      "lastFetchedAt": "2026-12-05T06:23:27Z",
-      "etag": "\"8r911b1tmtc3cw\"",
+      "contentHash": "083655915635ef44623b81ec569a4443d986849729e267861135ac072c257237",
+      "semanticHash": "60f69bf75a9786e69d4e8b6a816ed38223b280295c7e5bdeec5853e827b66bf0",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"13pt41rpqwoc4cz\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 1,
-      "lastError": "Run time budget exceeded before source request"
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 0
     },
     "https://wellcome.org/grant-funding/schemes/international-training-fellowships": {
-      "contentHash": "63e95073ac43887bac5859e9dab3e51e12cb7273c4a8011176e62f822a0a076c",
+      "contentHash": "0f40fc276380c35ce104d933f46d6627f4267487532087bd7b826386f998527e",
       "semanticHash": "ff69a7b98f3fd5ef1b7c2bc3817a58bc1532d2d94cc2f12af2bb3d01d2638bb3",
-      "lastFetchedAt": "2026-11-30T06:37:16Z",
-      "etag": "\"x3788l51966bwf\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"ly9vz6083b6bvt\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 2,
-      "lastError": "Run time budget exceeded before source request"
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 0
     },
     "https://wellcome.org/grant-funding/schemes/international-intermediate-fellowships": {
-      "contentHash": "bde0dbee012a8db759e3c2750f53c595e9b3d3f2c3913bd64f5046b43016dbb7",
+      "contentHash": "cced9a060f2bd9aa63b8fd69991eca6a48830c787b18ee65a75fbeea7d56f571",
       "semanticHash": "d29bb7fcfb844167ecb9ca6826e419fba9d68d2a11ee9e297eb3d1b04bd6c672",
-      "lastFetchedAt": "2026-11-30T06:37:16Z",
-      "etag": "\"yhvnm1mw4x69n1\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"39w5t8wby669mf\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 2,
-      "lastError": "Run time budget exceeded before source request"
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 0
     },
     "https://wellcome.org/what-we-do/our-work/how-write-wellcome-grant-application-schemes-closing-24-august-2021": {
-      "contentHash": "64b7ca7f4c8a29a88ebf58dc1b00ed4a09b929b3a8446ef2ca80ea9ef1ae0daf",
+      "contentHash": "538c09d40fbea222baea8c5cf6da586f74d2a4007bf093385e42d44dd9f80bf7",
       "semanticHash": "3af4c947feb26d21b0de62ae2cb1f179f14feb0e3770ca853dd5805a62155c24",
-      "lastFetchedAt": "2026-11-30T06:37:16Z",
-      "etag": "\"lxglc2js973pmg\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"xx1v3vf54u3pl9\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 2,
-      "lastError": "Run time budget exceeded before source request"
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 0
     },
     "https://wellcome.org/grant-funding/guidance/how-use-grant-tracker": {
       "contentHash": "576b3956b339e2c3372483c65870e9cfec894a76dc6d4374d4875ac37294b1b7",
@@ -3125,41 +3130,40 @@
       "consecutiveFailures": 15
     },
     "https://www.forskningsradet.no/en/calls-for-proposals-test/2019/test-application-collaborative-and-knowledge-building-project---collaborative-project/Download": {
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "Unsupported response content type",
-      "consecutiveFailures": 14
+      "consecutiveFailures": 15
     },
     "https://www.forskningsradet.no/en/calls-for-proposals-test/2019/test-application-innovation-project---innovation-project-for-the-industrial-sector/Download": {
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "Unsupported response content type",
-      "consecutiveFailures": 14
+      "consecutiveFailures": 15
     },
     "https://www.forskningsradet.no/en/calls-for-proposals-test/2019/test-application-innovation-project---innovation-project-for-the-public-sector/Download": {
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "Unsupported response content type",
-      "consecutiveFailures": 14
+      "consecutiveFailures": 15
     },
     "https://www.forskningsradet.no/en/calls-for-proposals-test/2019/test-application-project-outline/Download": {
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "Unsupported response content type",
-      "consecutiveFailures": 14
+      "consecutiveFailures": 15
     },
     "https://www.forskningsradet.no/en/call-for-proposals/2024/registration-call-norwegian-participants-partnerships-horizon-europe/Download": {
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "Unsupported response content type",
-      "consecutiveFailures": 14
+      "consecutiveFailures": 15
     },
     "https://www.forskningsradet.no/en/financing/received-funding-new-system/grant-letter/": {
-      "contentHash": "6baae7e834f144bddea6af8087dba46c46ba7c9374938309e5c27d0801bfea20",
-      "semanticHash": "fcb6b7ce5006dfa5d19a21c52240fd5c5f821716284c9da8be15099cecd918e7",
-      "lastFetchedAt": "2026-12-05T06:23:27Z",
+      "contentHash": "1db33e9689c4bb94f10398b219f26105d38d8cdc8e9e68e0038424dc2cfdd7c0",
+      "semanticHash": "c56ccc9677fc5a8592cc53d3258697ad7782b3d0e901b875e5f8ed6a046ab262",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 1,
-      "lastError": "Run time budget exceeded before source request"
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 0
     },
     "https://www.forskningsradet.no/en/call-for-proposals/2025/mandatory-outline-centre-sustainable-area-nature/Download": {
       "lastAttemptAt": "2026-12-10T13:20:57Z",
@@ -3892,14 +3896,14 @@
       "lastError": "HTTP 429"
     },
     "https://euraxess.ec.europa.eu/jobs/476246": {
-      "contentHash": "20d6c114d1df6a7f8a9feaf4f90d9db319335b9f2da54b3b34d3c03d13d5a0f7",
+      "contentHash": "ca5dfc2ce6a48b271fa17435c457ad76ef7c7b38d5947a264679bf3cb35c02af",
       "semanticHash": "a5db8ac54392510c6025f037942db6a2a3df6230b5b402fd109950d168436985",
-      "lastFetchedAt": "2026-12-09T09:59:56Z",
-      "etag": "W/\"1796810446-gzip\"",
-      "lastModified": "Wed, 09 Dec 2026 10:00:46 GMT",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797252595-gzip\"",
+      "lastModified": "Mon, 14 Dec 2026 12:49:55 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://euraxess.ec.europa.eu/jobs/476247": {
@@ -3910,19 +3914,19 @@
       "lastModified": "Thu, 12 Nov 2026 05:35:41 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 6,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 7,
       "lastError": "HTTP 429"
     },
     "https://www.forskningsradet.no/en/news/2026/why-a-new-application-system/": {
-      "contentHash": "35efe083fff14ff4c34c421ed0eea7d8b9ea6ad6807d5470f691d0d353694b2b",
-      "semanticHash": "ec906553017ef9fd84277d4f3fdf45bd193c9b74741587cd611ba144724524bc",
-      "lastFetchedAt": "2026-12-09T09:59:56Z",
+      "contentHash": "588a9592afe94947042e88008c2e8a4df1e71efa4e05bdc2138136c33d613bb3",
+      "semanticHash": "ddc82a24bacc2a7e99d2d25ce8433e979cb5cc87c1b46c91225f9d2b2b66a33e",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22arteriovenous+fistula%22+OR+TITLE_ABS%3A%22vascular+stenosis%22+OR+TITLE_ABS%3A%22hemodynamics%22+OR+TITLE_ABS%3A%22haemodynamics%22+OR+TITLE_ABS%3A%22cardiovascular+modelling%22+OR+TITLE_ABS%3A%22fluid+structure+interaction%22%29+AND+FIRST_PDATE%3A%5B2026-08-03+TO+2026-11-01%5D+sort_date%3Ay&format=json&resultType=core&pageSize=30": {
@@ -4323,8 +4327,8 @@
       "lastModified": "Thu, 12 Nov 2026 05:19:43 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 6,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 7,
       "lastError": "HTTP 429"
     },
     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22arteriovenous+fistula%22+OR+TITLE_ABS%3A%22vascular+stenosis%22+OR+TITLE_ABS%3A%22hemodynamics%22+OR+TITLE_ABS%3A%22haemodynamics%22+OR+TITLE_ABS%3A%22cardiovascular+modelling%22+OR+TITLE_ABS%3A%22fluid+structure+interaction%22%29+AND+FIRST_PDATE%3A%5B2026-08-11+TO+2026-11-09%5D+sort_date%3Ay&format=json&resultType=core&pageSize=30": {
@@ -4527,8 +4531,8 @@
       "lastModified": "Fri, 20 Nov 2026 04:51:49 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 4,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 5,
       "lastError": "HTTP 429"
     },
     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22arteriovenous+fistula%22+OR+TITLE_ABS%3A%22vascular+stenosis%22+OR+TITLE_ABS%3A%22hemodynamics%22+OR+TITLE_ABS%3A%22haemodynamics%22+OR+TITLE_ABS%3A%22cardiovascular+modelling%22+OR+TITLE_ABS%3A%22fluid+structure+interaction%22%29+AND+FIRST_PDATE%3A%5B2026-08-15+TO+2026-11-13%5D+sort_date%3Ay&format=json&resultType=core&pageSize=30": {
@@ -4849,8 +4853,8 @@
       "lastModified": "Thu, 03 Dec 2026 23:04:41 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 1,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 2,
       "lastError": "HTTP 429"
     },
     "https://euraxess.ec.europa.eu/jobs/481319": {
@@ -4861,8 +4865,8 @@
       "lastModified": "Fri, 20 Nov 2026 05:19:20 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 4,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 5,
       "lastError": "HTTP 429"
     },
     "https://euraxess.ec.europa.eu/jobs/481321": {
@@ -4873,14 +4877,14 @@
       "lastModified": "Fri, 20 Nov 2026 05:41:22 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 4,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 5,
       "lastError": "HTTP 429"
     },
     "https://euraxess.ec.europa.eu/jobs/481317": {
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "HTTP 429",
-      "consecutiveFailures": 5
+      "consecutiveFailures": 6
     },
     "https://euraxess.ec.europa.eu/jobs/481312": {
       "contentHash": "5c5f77f659b150d2a94f8393d36168205cab72584d67765be3a53c61b3304c94",
@@ -4890,8 +4894,8 @@
       "lastModified": "Fri, 20 Nov 2026 05:08:22 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 4,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 5,
       "lastError": "HTTP 429"
     },
     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22arteriovenous+fistula%22+OR+TITLE_ABS%3A%22vascular+stenosis%22+OR+TITLE_ABS%3A%22hemodynamics%22+OR+TITLE_ABS%3A%22haemodynamics%22+OR+TITLE_ABS%3A%22cardiovascular+modelling%22+OR+TITLE_ABS%3A%22fluid+structure+interaction%22%29+AND+FIRST_PDATE%3A%5B2026-08-23+TO+2026-11-21%5D+sort_date%3Ay&format=json&resultType=core&pageSize=30": {
@@ -5276,36 +5280,36 @@
       "consecutiveFailures": 0
     },
     "https://wellcome.org/about-us/our-people/our-teams/research-funding-team": {
-      "contentHash": "8e13e8720367278b7bf531d94fc9e1937d65dca2bda0bd2450802673005eab74",
+      "contentHash": "fd2739f6e1fb29c4b87130a92e843c0eec7a35c4d320d78a73fc2a59a95af067",
       "semanticHash": "84bcd98db18f6766a7968ac5f8bbfd45350992d983687b69d06647d40962f00d",
-      "lastFetchedAt": "2026-12-09T09:59:56Z",
-      "etag": "\"6ewll51u4z8sbl\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"vm97wtpng18sb0\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://wellcome.org/research-funding/guidance/prepare-to-apply/how-organisations-can-approve-and-submit-applications-wellcome": {
-      "contentHash": "a093f79d8218dcc2841324de12ab1f7cb0d53b59b44a18486de62209e4252a68",
+      "contentHash": "c4abc893efd717504674730ddc439af79250158c4c13a10a52c68de36c42a08b",
       "semanticHash": "360227647aaec325e70d65d72d4546780e477939e5a42e5aef1396b2ec7c1d65",
-      "lastFetchedAt": "2026-12-09T09:59:56Z",
-      "etag": "\"3qyeyyz35d3a42\"",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "\"g5b9qzhzio3a3h\"",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.forskningsradet.no/en/call-for-proposals/?timeframe=0&deadlineTypes=-8584012036854775808": {
-      "contentHash": "8f574baad53e6f1634db41de7bb30b92c80dbc12feb07fd4f7b0b74d566c0e7c",
-      "semanticHash": "504e329b40f692e2446b24a1c73991d59853d8e63dec8bf8f532d17e40d9530a",
-      "lastFetchedAt": "2026-12-09T09:59:56Z",
+      "contentHash": "89738becd433f1643767bfcc54b8d3735e683d8aa3ed49c291fe66828d759ea7",
+      "semanticHash": "a7af04cbded38aa5dcaf6473060eebc23babfb7f4b59a53fc510008b6f343ec0",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
       "etag": "",
       "lastModified": "",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "consecutiveFailures": 0
     },
     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22arteriovenous+fistula%22+OR+TITLE_ABS%3A%22vascular+stenosis%22+OR+TITLE_ABS%3A%22hemodynamics%22+OR+TITLE_ABS%3A%22haemodynamics%22+OR+TITLE_ABS%3A%22cardiovascular+modelling%22+OR+TITLE_ABS%3A%22fluid+structure+interaction%22%29+AND+FIRST_PDATE%3A%5B2026-08-31+TO+2026-11-29%5D+sort_date%3Ay&format=json&resultType=core&pageSize=30": {
@@ -5610,8 +5614,8 @@
       "lastModified": "Thu, 03 Dec 2026 23:20:15 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 1,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 2,
       "lastError": "HTTP 429"
     },
     "https://euraxess.ec.europa.eu/jobs/484635": {
@@ -5622,8 +5626,9 @@
       "lastModified": "Wed, 09 Dec 2026 09:56:37 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 0
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 1,
+      "lastError": "HTTP 429"
     },
     "https://euraxess.ec.europa.eu/jobs/484632": {
       "contentHash": "7429c36b22dd5af11eb3cd5ed2134f29dfcbc2e5352bc34e4e1bb7930b74b0dd",
@@ -5633,14 +5638,14 @@
       "lastModified": "Thu, 03 Dec 2026 20:56:16 GMT",
       "parseStatus": "html",
       "parseErrors": [],
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
-      "consecutiveFailures": 1,
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 2,
       "lastError": "HTTP 429"
     },
     "https://euraxess.ec.europa.eu/jobs/484622": {
-      "lastAttemptAt": "2026-12-09T09:59:56Z",
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
       "lastError": "HTTP 429",
-      "consecutiveFailures": 2
+      "consecutiveFailures": 3
     },
     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22arteriovenous+fistula%22+OR+TITLE_ABS%3A%22vascular+stenosis%22+OR+TITLE_ABS%3A%22hemodynamics%22+OR+TITLE_ABS%3A%22haemodynamics%22+OR+TITLE_ABS%3A%22cardiovascular+modelling%22+OR+TITLE_ABS%3A%22fluid+structure+interaction%22%29+AND+FIRST_PDATE%3A%5B2026-09-06+TO+2026-12-05%5D+sort_date%3Ay&format=json&resultType=core&pageSize=30": {
       "contentHash": "87e78647eb8d156b082e51a0d16dd653a50ca2be707301b26913686ba5833bc9",
@@ -6098,9 +6103,62 @@
       "parseErrors": [],
       "lastAttemptAt": "2026-12-13T11:58:18Z",
       "consecutiveFailures": 0
+    },
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22arteriovenous+fistula%22+OR+TITLE_ABS%3A%22vascular+stenosis%22+OR+TITLE_ABS%3A%22hemodynamics%22+OR+TITLE_ABS%3A%22haemodynamics%22+OR+TITLE_ABS%3A%22cardiovascular+modelling%22+OR+TITLE_ABS%3A%22fluid+structure+interaction%22%29+AND+FIRST_PDATE%3A%5B2026-09-15+TO+2026-12-14%5D+sort_date%3Ay&format=json&resultType=core&pageSize=30": {
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "lastError": "The read operation timed out",
+      "consecutiveFailures": 1
+    },
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22biomedical+optics%22+OR+TITLE_ABS%3A%22biophotonics%22+OR+TITLE_ABS%3A%22photoplethysmography%22+OR+TITLE_ABS%3A%22diffuse+correlation+spectroscopy%22+OR+TITLE_ABS%3A%22near+infrared+spectroscopy%22+OR+TITLE_ABS%3A%22laser+speckle%22+OR+TITLE_ABS%3A%22wearable+sensors%22%29+AND+FIRST_PDATE%3A%5B2026-09-15+TO+2026-12-14%5D+sort_date%3Ay&format=json&resultType=core&pageSize=30": {
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "lastError": "The read operation timed out",
+      "consecutiveFailures": 1
+    },
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22inverse+problems%22+OR+TITLE_ABS%3A%22physics+informed+machine+learning%22+OR+TITLE_ABS%3A%22scientific+machine+learning%22+OR+TITLE_ABS%3A%22domain+adaptation%22+OR+TITLE_ABS%3A%22sim+to+real%22+OR+TITLE_ABS%3A%22signal+denoising%22+OR+TITLE_ABS%3A%22edge+AI%22%29+AND+FIRST_PDATE%3A%5B2026-09-15+TO+2026-12-14%5D+sort_date%3Ay&format=json&resultType=core&pageSize=30": {
+      "contentHash": "b0628b4d84ace679a33f64bf2ef8e49ac6b9d4f884acce49ef187ef3878b650b",
+      "semanticHash": "b0628b4d84ace679a33f64bf2ef8e49ac6b9d4f884acce49ef187ef3878b650b",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "",
+      "lastModified": "",
+      "parseStatus": "bibliographic-metadata",
+      "parseErrors": [],
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 0
+    },
+    "https://euraxess.ec.europa.eu/jobs/487204": {
+      "contentHash": "7700801c08147549b737f899ccaa87c25ca8f15ad2084615d4b9c146f1108dee",
+      "semanticHash": "12651fd8cabd8182d0f231c15b278447de620c48c8cad7cf48add3fc58d06997",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "W/\"1797252500-gzip\"",
+      "lastModified": "Mon, 14 Dec 2026 12:48:20 GMT",
+      "parseStatus": "html",
+      "parseErrors": [],
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 0
+    },
+    "https://euraxess.ec.europa.eu/jobs/487206": {
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "lastError": "HTTP 429",
+      "consecutiveFailures": 1
+    },
+    "https://www.forskningsradet.no/en/call-for-proposals/2026/mandatory-project-outlines-defense-capability-security-preparedness/": {
+      "contentHash": "5e0331eece95458ac0ee508a4a3391de1b485fa7dc551dd03652b358165f2ecb",
+      "semanticHash": "9bb6e5823b181acb153c63f45428126acace6980e9bba094087d480d5966069b",
+      "lastFetchedAt": "2026-12-14T12:47:55Z",
+      "etag": "",
+      "lastModified": "",
+      "parseStatus": "html",
+      "parseErrors": [],
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "consecutiveFailures": 0
+    },
+    "https://www.forskningsradet.no/en/call-for-proposals/2026/follow-up-on-the-truth-and-reconciliation-commissions-report/~/link/723dc90857f54e6b923873d18f838687.aspx": {
+      "lastAttemptAt": "2026-12-14T12:47:55Z",
+      "lastError": "HTTP 404",
+      "consecutiveFailures": 1
     }
   },
   "schemaVersion": 1,
-  "lastRunAt": "2026-12-13T12:03:48Z",
-  "revision": "49106669646-1"
+  "lastRunAt": "2026-12-14T12:53:27Z",
+  "revision": "49289709495-1"
 }
