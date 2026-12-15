@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://www.aiphysics.me/">
+  <title>Signal Atlas · 已迁移至官网</title>
+  <script>(() => {
+  if (location.hostname !== 'shawn-w-ri.github.io') return;
+  const site = new URL('https://www.aiphysics.me/');
+  for (const [key, value] of new URLSearchParams(location.search)) {
+    if (/^(model|task|family|q|sort|p_[a-zA-Z0-9_]+)$/.test(key)) site.searchParams.set(key, value);
+  }
+  if (/^#[a-zA-Z][a-zA-Z0-9_-]*$/.test(location.hash)) site.hash = location.hash;
+  location.replace(site.href);
+})();</script>
+  <noscript><meta http-equiv="refresh" content="0;url=https://www.aiphysics.me/"></noscript>
+  <style>
+    body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f3f9f8;color:#132e3b;font:16px/1.7 system-ui,sans-serif}
+    main{padding:2rem} strong{color:#007b7a;letter-spacing:.15em} h1{margin:.6rem 0;font-size:1.6rem} a{color:#006968;text-underline-offset:.2em}
+  </style>
+</head>
+<body><main>
+  <strong>SIGNAL ATLAS</strong>
+  <h1>时序信号学习平台已迁移</h1>
+  <a href="https://www.aiphysics.me/">前往 www.aiphysics.me →</a>
+</main></body>
+</html>
